@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { BrowserRouter as Router, Switch, Route } from 'react-router-dom';
+import Footer from './components/footer'; 
 import NavBar from './components/NavBar';
 import About from './components/About';
 import Login from './components/Login';
@@ -11,12 +12,11 @@ import Specials from './components/specials';
 import MealPlan from './components/MealPlan';
 import Cart from './components/Cart';
 
-function App() {
-  
-
+function App() { 
   return (
     <>
       <Router>
+        
         <NavBar />
         <div className="container">
           <Switch>
@@ -50,7 +50,9 @@ function App() {
           
      
           </Switch>
+          
         </div>
+        
       </Router>
     </>
   );
