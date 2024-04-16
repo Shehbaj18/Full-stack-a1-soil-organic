@@ -14,17 +14,30 @@ const NavBar = () => {
                         <li className="nav-item">
                             <Link className="nav-link" to="/about">About</Link>
                         </li>
-                        <li className="nav-item">
-                            <Link className="nav-link" to="/shop">Shop</Link>
+                        <li className="nav-item dropdown"> {/* Shop dropdown */}
+                            <Link className="nav-link dropdown-toggle" to="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Shop
+                            </Link>
+                            <ul className="dropdown-menu" aria-labelledby="navbarDropdown">
+                                <li><Link className="dropdown-item" to="/shop">Shop All</Link></li>
+                                <li><Link className="dropdown-item" to="/specials">Specials</Link></li>
+                                <li><Link className="dropdown-item" to="/shop/tea">Tea</Link></li>
+                                <li><Link className="dropdown-item" to="/shop/meat">Meat</Link></li>
+                                <li><Link className="dropdown-item" to="/shop/dairy">Dairy</Link></li>
+                                <li><Link className="dropdown-item" to="/shop/vegetables">Vegetables</Link></li>
+                            </ul>
                         </li>
                         <li className="nav-item">
-                            <Link className="nav-link" to="/specials">Specials</Link> {/* Link to Specials page */}
+                            <Link className="nav-link" to="/specials">Specials</Link> 
                         </li>
                         <li className="nav-item">
-                            <Link className="nav-link" to="/mealplan">Meal Plan</Link> {/* Link to MealPlan page */}
+                            <Link className="nav-link" to="/mealplan">Meal Plan</Link> 
                         </li>
                         <li className="nav-item">
                             <Link className="nav-link" to="/profile">Profile</Link>
+                        </li>
+                        <li className="nav-item"> 
+                            <Link className="nav-link" to="/cart">Cart</Link>
                         </li>
                     </ul>
                     <form className="d-flex"> 
