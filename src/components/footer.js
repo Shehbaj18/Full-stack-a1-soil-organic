@@ -7,33 +7,31 @@ function Footer() {
     <footer className="footer">
       <div className="footer-content">
         <div className="footer-section about">
-          <h2>About Us</h2>
-          <p>Local Organic Delivery is dedicated to providing fresh, organic produce to our customers.</p>
+          <h2>SOIL Organics</h2>
+          <p>We focus on bringing premium organic fresh food to the community!</p>
         </div>
         <div className="footer-section links">
           <h2>Quick Links</h2>
           <ul>
-            <li><Link to="/">Home</Link></li>
-            <li><Link to="/products">Products</Link></li>
-            <li><Link to="/about">About</Link></li>
-            <li><Link to="/contact">Contact</Link></li>
+            <li><Link to="/Home">Home</Link></li>
+            <li><Link to="/Shop">Shop</Link></li>
+            <li><Link to="/About">About</Link></li>
+            <li><Link to="/Specials">Specials</Link></li>
+            <li><Link to="/Seminars">Seminars</Link></li>
           </ul>
         </div>
         <div className="footer-section contact">
           <h2>Contact Us</h2>
           <ul>
-            <li>Email: info@localorganicdelivery.com</li>
+            <li>Email: support@soilorganic.com</li>
             <li>Phone: 123-456-7890</li>
-            <li>Address: 123 Main St, City, Country</li>
+            <li>Address: 123 High St, Preston VIC, Australia</li>
           </ul>
         </div>
-        <div className="footer-section social">
-          <h2>Follow Us</h2>
-          <div className="social-links">
-            <Link to="#"><i className="fab fa-facebook"></i></Link>
-            <Link to="#"><i className="fab fa-instagram"></i></Link>
-            <Link to="#"><i className="fab fa-twitter"></i></Link>
-          </div>
+        <div className="footer-section acknowledgment">
+          <p>
+          We acknowledge the Traditional Owners of Country on which we work, the Wurundjeri people of the Kulin Nation. We recognise their continuing connection to land, waters and culture, and ​pay our respects to their Elders.
+          </p>
         </div>
       </div>
     </footer>
