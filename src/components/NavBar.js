@@ -30,17 +30,12 @@ const NavBar = () => {
                                 <li><Link className="dropdown-item" to="/shop/vegetables">Vegetables</Link></li>
                             </ul>
                         </li>
-                        <li className="nav-item">
-                            <Link className="nav-link" to="/specials">Specials</Link> 
-                        </li>
+        
                         <li className="nav-item">
                             <Link className="nav-link" to="/mealplan">Meal Plan</Link> 
                         </li>
                         <li className="nav-item">
-                            <Link className="nav-link" to="/profile">Profile</Link>
-                        </li>
-                        <li className="nav-item"> 
-                            <Link className="nav-link" to="/cart">Cart</Link>
+                            <Link className="nav-link" to="/seminars">Seminars</Link> 
                         </li>
                     </ul>
                     <form className="d-flex"> 
