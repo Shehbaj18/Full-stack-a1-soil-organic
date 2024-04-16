@@ -38,6 +38,9 @@ function App() {
             <Route exact path="/shop">
               <Shop />
             </Route>
+            <Route exact path="/Seminars">
+              <Seminars />
+            </Route>
             <Route exact path="/specials">
               <Specials />
             </Route>
