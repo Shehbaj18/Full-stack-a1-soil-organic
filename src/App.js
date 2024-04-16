@@ -1,21 +1,23 @@
-import React from 'react';
-import { BrowserRouter as Router, Switch, Route } from "react-router-dom";
+import React, { useState } from 'react';
+import { BrowserRouter as Router, Switch, Route } from 'react-router-dom';
 import NavBar from './components/NavBar';
 import About from './components/About';
-import Login from './components/Login'; 
-import Register from './components/Register'; 
-import Home from './components/Home'; 
-import Profile from './components/profile'; 
+import Login from './components/Login';
+import Register from './components/Register';
+import Home from './components/Home';
+import Profile from './components/profile';
 import Shop from './components/Shop';
-import Specials from './components/specials'; // Import the Specials component
-import MealPlan from './components/MealPlan'; // Import the MealPlan component
+import Specials from './components/specials';
+import MealPlan from './components/MealPlan';
+import Cart from './components/Cart';
 
 function App() {
+  
+
   return (
     <>
       <Router>
         <NavBar />
-        
         <div className="container">
           <Switch>
             <Route exact path="/">
@@ -30,18 +32,20 @@ function App() {
             <Route exact path="/register">
               <Register />
             </Route>
-            <Route exact path="/profile"> 
+            <Route exact path="/profile">
               <Profile />
             </Route>
-            <Route exact path="/shop"> 
+            <Route exact path="/shop">
               <Shop />
             </Route>
-            <Route exact path="/specials"> {/* Route for Specials page */}
+            <Route exact path="/specials">
               <Specials />
             </Route>
-            <Route exact path="/mealplan"> {/* Route for MealPlan page */}
+            <Route exact path="/mealplan">
               <MealPlan />
             </Route>
+          
+     
           </Switch>
         </div>
       </Router>
