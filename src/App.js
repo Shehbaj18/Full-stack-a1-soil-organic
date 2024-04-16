@@ -5,7 +5,7 @@ import About from './components/About';
 import Login from './components/Login';
 import Register from './components/Register';
 import Home from './components/Home';
-import Profile from './components/profile';
+import Profile from './components/Profile';
 import Shop from './components/Shop';
 import Specials from './components/specials';
 import MealPlan from './components/MealPlan';
