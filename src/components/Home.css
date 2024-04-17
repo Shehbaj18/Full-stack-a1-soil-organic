@@ -1,4 +1,35 @@
-body {
-    /* Use the imported image as the background */
-    background-image: url('./images/profile.png');
-  }
+.home {
+  background-color: #f5f5f5; /* Set background color */
+  padding: 0px 0; /* Add padding for spacing */
+}
+
+.home-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 1200px; /* Set maximum width for content */
+  margin: 0 auto; /* Center content horizontally */
+}
+
+.home-section {
+  margin-bottom: 0px; /* Add space between sections */
+  text-align: center; /* Center text */
+}
+
+.home-section:nth-child(1) {
+  background-image: url('./images/profile.png'); /* Add background image */
+  background-size: cover; /* Cover the entire container */
+  background-position: center; /* Center the background image */
+  color: white; /* Set text color */
+  padding: 0px; /* Add padding for spacing */
+}
+
+.home-section h2 {
+  font-size: 2rem; /* Set heading font size */
+  margin-bottom: 10px; /* Add space below heading */
+}
+
+.home-section p {
+  font-size: 1.2rem; /* Set paragraph font size */
+}
+
