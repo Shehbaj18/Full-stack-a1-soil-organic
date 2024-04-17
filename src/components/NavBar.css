@@ -22,7 +22,7 @@
 
 /* Style for the dropdown items */
 .dropdown-item {
-  color: #000000; /* White text color */
+  color: #000000; 
 }
 
 .dropdown-item:hover {
@@ -46,4 +46,8 @@
 /* Style for button hover */
 .navbar .btn:hover {
   background-color: rgba(57, 76, 41, 0.334); /* Semi-transparent white on hover */
+}
+
+.navbar .btn-primary {
+  color: #000000; 
 }
