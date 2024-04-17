@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import './Banner.css';
-import logo from './images/right.png'; 
+import logo from '../images/right.png'; 
 
 
 function Banner() {

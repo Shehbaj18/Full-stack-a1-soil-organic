@@ -1,8 +1,8 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import './NavBar.css';
-import user from './images/user.png'; 
-import cart from './images/cart.png'; 
+import user from '../images/user.png'; 
+import cart from '../images/cart.png'; 
 
 const NavBar = () => {
     return (
