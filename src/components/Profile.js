@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { useHistory } from "react-router-dom";
 import "./Profile.css";
-import profileImage from "../images/profile.png"; // Import the image
+import profileImage from "../images/profile.jpg"; // Import the image
 
 function Profile() {
   const [userData, setUserData] = useState(null);
@@ -92,8 +92,10 @@ function Profile() {
                     <label>Phone:</label>
                     <input type="tel" className="form-control" name="phone" value={editData.phone} onChange={handleChange} />
                   </div>
-                  <button type="submit" className="btn btn-primary">Save</button>
-                  <button type="button" className="btn btn-secondary" onClick={() => setEditMode(false)}>Cancel</button>
+                  <div className="btn-group">
+                    <button type="submit" className="btn btn-primary mr-2">Save</button>
+                    <button type="button" className="btn btn-secondary" onClick={() => setEditMode(false)}>Cancel</button>
+                  </div>
                 </form>
               </div>
             ) : (
@@ -102,11 +104,13 @@ function Profile() {
                 <p><strong>Email:</strong> {userData.email}</p>
                 <p><strong>Phone:</strong> {userData.phone}</p>
                 <p><strong>Date of Joining:</strong> {new Date(userData.joinDate).toLocaleString()}</p>
-                <button className="btn btn-primary" onClick={handleEdit}>Edit</button>
-                <button className="btn btn-danger" onClick={handleDelete}>Delete</button>
+                <div className="btn-group">
+                  <button className="btn btn-primary mr-2" onClick={handleEdit}>Edit</button>
+                  <button className="btn btn-danger" onClick={handleDelete}>Delete</button>
+                </div>
               </div>
             )}
-            <button className="btn btn-warning" onClick={handleLogout}>Logout</button>
+            <button className="btn btn-warning mt-3" onClick={handleLogout}>Logout</button>
           </div>
         ) : (
           <div className="alert alert-warning">Please log in.</div>
