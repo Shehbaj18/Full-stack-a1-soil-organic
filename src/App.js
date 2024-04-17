@@ -8,6 +8,7 @@ import Register from './components/Register';
 import Home from './components/Home';
 import Profile from './components/Profile';
 import Shop from './components/Shop';
+import Seminars from './components/Seminars';
 import Specials from './components/specials';
 import MealPlan from './components/MealPlan';
 import Footer from './components/footer'; 
