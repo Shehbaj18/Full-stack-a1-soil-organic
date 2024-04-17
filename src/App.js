@@ -11,7 +11,6 @@ import Shop from './components/Shop';
 import Seminars from './components/Seminars';
 import Specials from './components/specials';
 import MealPlan from './components/MealPlan';
-import Cart from './components/Cart';
 import Footer from './components/footer'; 
 
 function App() { 
