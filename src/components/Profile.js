@@ -1,8 +1,8 @@
 // Profile.js
 import React, { useEffect, useState } from "react";
 import { useHistory } from "react-router-dom";
-import "./profile.css";
-import profileImage from "../images/profile.png"; // Import the image
+import "./Profile.css";
+import profileImage from "./images/profile.png"; // Import the image
 
 function Profile() {
   const [userData, setUserData] = useState(null);
