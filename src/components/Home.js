@@ -4,27 +4,37 @@ import './Home.css';
 
 function Home() {
   return (
-    <footer className="home">
+    <div className="home">
       <div className="home-content">
-        <div className="home-section 1">
+        <div className="home-section">
           <h2>SOIL Organics</h2>
           <p>We focus on bringing premium organic fresh food to the community!</p>
         </div>
         <div className="home-section links">
           <h2>Quick Links</h2>
-          
+          <ul>
+            <li><Link to="/Home">Home</Link></li>
+            <li><Link to="/Shop">Shop</Link></li>
+            <li><Link to="/About">About</Link></li>
+            <li><Link to="/Specials">Specials</Link></li>
+            <li><Link to="/Seminars">Seminars</Link></li>
+          </ul>
         </div>
-        <div className="home-section 2">
+        <div className="home-section contact">
           <h2>Contact Us</h2>
-          
+          <ul>
+            <li>Email: support@soilorganic.com</li>
+            <li>Phone: 123-456-7890</li>
+            <li>Address: 123 High St, Preston VIC, Australia</li>
+          </ul>
         </div>
-        <div className="home-section 3">
+        <div className="home-section acknowledgment">
           <p>
-          We acknowledge the Traditional Owners of Country on which we work, the Wurundjeri people of the Kulin Nation. We recognise their continuing connection to land, waters and culture, and ​pay our respects to their Elders.
+            We acknowledge the Traditional Owners of Country on which we work, the Wurundjeri people of the Kulin Nation. We recognise their continuing connection to land, waters and culture, and ​pay our respects to their Elders.
           </p>
         </div>
       </div>
-    </footer>
+    </div>
   );
 }
 
