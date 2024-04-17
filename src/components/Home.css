@@ -17,7 +17,7 @@
 }
 
 .home-section:nth-child(1) {
-  background-image: url('./images/profile.png'); /* Add background image */
+  background-image: url('../images/profile.png'); /* Add background image */
   background-size: cover; /* Cover the entire container */
   background-position: center; /* Center the background image */
   color: white; /* Set text color */

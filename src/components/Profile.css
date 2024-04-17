@@ -1,8 +1,3 @@
-/* profile.css */
-body {
-  /* Use the imported image as the background */
-  background-image: url('./images/profile.png');
-}
 
 .container-profile {
   /* Additional styles for the container */
