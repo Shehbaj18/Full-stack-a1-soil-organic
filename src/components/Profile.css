@@ -1,5 +1,11 @@
-.profile {
-  background-color: #ffffff;
+/* profile.css */
+body {
+  /* Use the imported image as the background */
+  background-image: url('../images/profile.png');
+}
+
+.container-profile {
+  /* Additional styles for the container */
   padding: 20px;
   border-radius: 8px;
   box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
@@ -7,10 +13,15 @@
   margin: auto; /* Center horizontally */
 }
 
-.profile h2 {
+.container-profile h2 {
   text-align: center;
   color: white; /* Add this line to change the color to white */
 }
+
+.profile {
+  background-color: white; /* Set the background color to white */
+}
+
 .profile form {
   margin-bottom: 20px;
 }
@@ -21,13 +32,6 @@
 
 .profile label {
   font-weight: bold;
-}
-
-.profile body {
-  background-image: url('../images/profile.png'); /* Assuming profile.png is located in the src/images directory */
-  background-size: cover; /* Cover the entire background */
-  background-position: center; /* Center the background */
-  background-color: #61ddf3; /* Set your desired background color */
 }
 
 .profile input[type="text"],

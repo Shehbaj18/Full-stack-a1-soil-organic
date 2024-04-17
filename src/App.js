@@ -10,7 +10,6 @@ import Profile from './components/Profile';
 import Shop from './components/Shop';
 import Specials from './components/specials';
 import MealPlan from './components/MealPlan';
-import Cart from './components/Cart';
 import Footer from './components/footer'; 
 
 function App() { 

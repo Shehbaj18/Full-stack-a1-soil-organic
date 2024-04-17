@@ -1,7 +1,8 @@
+// Profile.js
 import React, { useEffect, useState } from "react";
 import { useHistory } from "react-router-dom";
 import "./profile.css";
-
+import profileImage from "../images/profile.png"; // Import the image
 
 function Profile() {
   const [userData, setUserData] = useState(null);
@@ -55,45 +56,60 @@ function Profile() {
   };
 
   return (
-    <div className="container">
-      <h2 className="mt-4">Profile</h2>
-      {successMessage && <div className="alert alert-success">{successMessage}</div>}
-      {userData ? (
-        <div className="profile">
-          {editMode ? (
-            <div>
-              <form onSubmit={handleSaveEdit}>
-                <div className="form-group">
-                  <label>Name:</label>
-                  <input type="text" className="form-control" name="name" value={editData.name} onChange={handleChange} />
-                </div>
-                <div className="form-group">
-                  <label>Email:</label>
-                  <input type="email" className="form-control" name="email" value={editData.email} onChange={handleChange} />
-                </div>
-                <div className="form-group">
-                  <label>Phone:</label>
-                  <input type="tel" className="form-control" name="phone" value={editData.phone} onChange={handleChange} />
-                </div>
-                <button type="submit" className="btn btn-primary">Save</button>
-                <button type="button" className="btn btn-secondary" onClick={() => setEditMode(false)}>Cancel</button>
-              </form>
-            </div>
-          ) : (
-            <div>
-              <p><strong>Name:</strong> {userData.name}</p>
-              <p><strong>Email:</strong> {userData.email}</p>
-              <p><strong>Phone:</strong> {userData.phone}</p>
-              <p><strong>Date of Joining:</strong> {new Date(userData.joinDate).toLocaleString()}</p>
-              <button className="btn btn-primary" onClick={handleEdit}>Edit</button>
-              <button className="btn btn-danger" onClick={handleDelete}>Delete</button>
-            </div>
-          )}
-          <button className="btn btn-warning" onClick={handleLogout}>Logout</button>
-        </div>
-      ) : (
-        <p>No user data found.</p>
-      )}
+    <div>
+      {/* Set background image for the profile page */}
+      <style>
+        {`
+          body {
+            background-image: url(${profileImage});
+            background-size: cover;
+            background-position: center;
+            padding: 20px;
+            margin: 0;
+            font-family: sans-serif;
+          }
+        `}
+      </style>
+      <div className="container-profile">
+        <h2 className="mt-4">Profile</h2>
+        {successMessage && <div className="alert alert-success">{successMessage}</div>}
+        {userData ? (
+          <div className="profile">
+            {editMode ? (
+              <div>
+                <form onSubmit={handleSaveEdit}>
+                  <div className="form-group">
+                    <label>Name:</label>
+                    <input type="text" className="form-control" name="name" value={editData.name} onChange={handleChange} />
+                  </div>
+                  <div className="form-group">
+                    <label>Email:</label>
+                    <input type="email" className="form-control" name="email" value={editData.email} onChange={handleChange} />
+                  </div>
+                  <div className="form-group">
+                    <label>Phone:</label>
+                    <input type="tel" className="form-control" name="phone" value={editData.phone} onChange={handleChange} />
+                  </div>
+                  <button type="submit" className="btn btn-primary">Save</button>
+                  <button type="button" className="btn btn-secondary" onClick={() => setEditMode(false)}>Cancel</button>
+                </form>
+              </div>
+            ) : (
+              <div>
+                <p><strong>Name:</strong> {userData.name}</p>
+                <p><strong>Email:</strong> {userData.email}</p>
+                <p><strong>Phone:</strong> {userData.phone}</p>
+                <p><strong>Date of Joining:</strong> {new Date(userData.joinDate).toLocaleString()}</p>
+                <button className="btn btn-primary" onClick={handleEdit}>Edit</button>
+                <button className="btn btn-danger" onClick={handleDelete}>Delete</button>
+              </div>
+            )}
+            <button className="btn btn-warning" onClick={handleLogout}>Logout</button>
+          </div>
+        ) : (
+          <p>No user data found.</p>
+        )}
+      </div>
     </div>
   );
 }
