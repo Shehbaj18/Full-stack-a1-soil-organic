@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { useHistory } from "react-router-dom";
-import "./profile.css";
+import "./Profile.css";
 
 
 function Profile() {

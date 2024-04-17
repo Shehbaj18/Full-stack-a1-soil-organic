@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Button, Alert } from 'react-bootstrap';
 import './ShoppingCart.css';
-import logo from '../images/organic tea.png';
+import logo from './images/organic tea.png';
 
 function ShoppingCart({ cartItems, setCartItems }) {
   const [quantity, setQuantity] = useState({});

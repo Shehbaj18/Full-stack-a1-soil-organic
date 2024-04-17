@@ -24,7 +24,7 @@
 }
 
 .profile body {
-  background-image: url('../images/profile.png'); /* Assuming profile.png is located in the src/images directory */
+  background-image: url('./images/profile.png'); /* Assuming profile.png is located in the src/images directory */
   background-size: cover; /* Cover the entire background */
   background-position: center; /* Center the background */
   background-color: #61ddf3; /* Set your desired background color */
