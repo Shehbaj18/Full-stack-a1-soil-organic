@@ -1,4 +1,3 @@
-// Profile.js
 import React, { useEffect, useState } from "react";
 import { useHistory } from "react-router-dom";
 import "./Profile.css";
@@ -15,8 +14,11 @@ function Profile() {
     const storedUserData = localStorage.getItem("userData");
     if (storedUserData) {
       setUserData(JSON.parse(storedUserData));
+    } else {
+      // Redirect to the login page if user data is not found
+      history.push("/login");
     }
-  }, []);
+  }, [history]);
 
   const handleEdit = () => {
     setEditMode(true);
@@ -107,7 +109,7 @@ function Profile() {
             <button className="btn btn-warning" onClick={handleLogout}>Logout</button>
           </div>
         ) : (
-          <p>No user data found.</p>
+          <div className="alert alert-warning">Please log in.</div>
         )}
       </div>
     </div>

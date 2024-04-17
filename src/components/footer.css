@@ -1,6 +1,7 @@
 .footer {
   background-color: #005713;
   padding: 50px 0;
+  margin-top: 20px; /* Adjust the margin value to create space between content and footer */
 }
 
 .footer-content {
@@ -47,5 +48,3 @@
   color: #fff;
   text-decoration: none;
 }
-
-
