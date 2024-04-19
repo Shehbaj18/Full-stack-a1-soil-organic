@@ -1,7 +1,7 @@
+// Shop.js
 import React, { useState } from 'react';
 import { useHistory } from 'react-router-dom';
 import ShoppingCart from './ShoppingCart';
-import Cart from './cart';
 
 function Shop() {
   const history = useHistory();
@@ -17,7 +17,6 @@ function Shop() {
     <div>
       <h1>Shop Page</h1>
       <ShoppingCart cartItems={cartItems} setCartItems={setCartItems} />
-      <Cart cartItems={cartItems} />
     </div>
   );
 }

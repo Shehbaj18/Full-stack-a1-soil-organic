@@ -42,7 +42,7 @@ const NavBar = () => {
                         <Link className="btn btn-primary mx-1" to="/Profile" role="button">
                         <img src={user} alt="User" />
                         </Link>
-                        <Link className="btn btn-primary mx-1" to="/ShoppingCartart" role="button">
+                        <Link className="btn btn-primary mx-1" to="/cart" role="button">
                         <img src={cart} alt="cart" />
                         </Link>
                         <Link className="btn btn-primary mx-2" to="/Login" role="button">Login</Link>
