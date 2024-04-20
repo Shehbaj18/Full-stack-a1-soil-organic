@@ -39,6 +39,7 @@
   margin-left: 20px; 
 }
 
+
 .footer-section ul {
   list-style: none;
   padding: 0;
@@ -51,4 +52,11 @@
 .footer-section a {
   color: #fff;
   text-decoration: none;
+
 }
+
+.footer-section a:hover {
+  text-decoration: underline;
+
+}
+
