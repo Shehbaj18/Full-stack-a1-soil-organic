@@ -23,11 +23,11 @@ const NavBar = () => {
                             </Link>
                             <ul className="dropdown-menu" aria-labelledby="navbarDropdown">
                                 <li><Link className="dropdown-item" to="/shop">Shop All</Link></li>
-                                <li><Link className="dropdown-item" to="/specials">Specials</Link></li>
-                                <li><Link className="dropdown-item" to="/shop/tea">Tea</Link></li>
+                                <li><Link className="dropdown-item" to="/specials">SPECIALS</Link></li>
+                                <li><Link className="dropdown-item" to="/shop/tea">Tea & Cofee</Link></li>
                                 <li><Link className="dropdown-item" to="/shop/meat">Meat</Link></li>
-                                <li><Link className="dropdown-item" to="/shop/dairy">Dairy</Link></li>
-                                <li><Link className="dropdown-item" to="/shop/vegetables">Vegetables</Link></li>
+                                <li><Link className="dropdown-item" to="/shop/dairy">Eggs & Dairy</Link></li>
+                                <li><Link className="dropdown-item" to="/shop/vegetables">Fruits & Vegetables</Link></li>
                             </ul>
                         </li>
         

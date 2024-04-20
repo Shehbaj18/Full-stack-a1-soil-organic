@@ -15,7 +15,6 @@ function Shop() {
 
   return (
     <div>
-      <h1>Shop Page</h1>
       <ShoppingCart cartItems={cartItems} setCartItems={setCartItems} />
       {/* Pass the cartItems array to the Checkout component */}
       <Checkout cartItems={cartItems} /> 

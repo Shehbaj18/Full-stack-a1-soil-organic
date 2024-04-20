@@ -1,7 +1,7 @@
 .shopping-cart-container {
   max-width: 800px;
   margin: 0 auto;
-  padding: 20px;
+  padding: 10px;
 }
 
 .cart-items {
@@ -19,7 +19,7 @@
 
 .cart-item img {
   width: 100%;
-  height: auto;
+  height: 35vh;
   border-radius: 8px 8px 0 0; /* Rounded corners for top */
 }
 
@@ -52,7 +52,7 @@
 
 .item-options button {
   border: none;
-  background-color: #007bff;
+  background-color: #000000;
   color: #fff;
   padding: 8px 12px;
   border-radius: 5px;
@@ -60,5 +60,5 @@
 }
 
 .item-options button:hover {
-  background-color: #0056b3;
+  text-decoration: underline;
 }
