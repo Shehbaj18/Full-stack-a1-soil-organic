@@ -1,12 +1,13 @@
-.box-container, .box-container-reverse {
+.box-container {
     display: flex;
     align-items: center;
-    justify-content: space-between;
-    margin-bottom: 20px; /* Add space between each paragraph block */
+    justify-content: space-between; /* Ensures content and image are spaced out */
+    flex-direction: row; /* Default direction, content on the left, image on the right */
+    margin-bottom: 20px;
 }
 
 .box-container-reverse {
-    flex-direction: row-reverse;
+    flex-direction: row-reverse; /* Reverses the order, image on the left, content on the right */
 }
 
 .box {
@@ -14,20 +15,13 @@
     background-color: #f0f0f0;
     border-radius: 8px;
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-    flex: 1; /* Ensure the box takes up only the necessary space */
+    flex: 1; /* Adjust this value as needed to control the box size */
+    margin: 0 20px; /* Adds spacing between the box and the image */
 }
 
-.box p {
-    margin-bottom: 0; /* Remove default bottom margin for paragraphs */
-}
-
-/* Adjust the image styles to work with flexbox instead of absolute positioning */
-.right-img, .left-img {
-    max-width: 50%; /* Limit image width to half of the container */
-    margin-left: 20px; /* Add some space between the text and the image */
-}
-
-.box-container-reverse .right-img, .box-container-reverse .left-img {
-    margin-left: 0;
-    margin-right: 20px; /* Add space on the right for reversed containers */
+.img-fluid {
+    flex: 1; /* Adjust this value as needed to control the image size */
+    max-width: 50%; /* Adjust max-width to control the image size */
+    height: auto; /* Maintain aspect ratio */
+    margin: 0 20px; /* Adds spacing between the image and the box */
 }
