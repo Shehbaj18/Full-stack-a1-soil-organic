@@ -1,60 +1,53 @@
-.container {
+.tea-container {
     max-width: 800px;
     margin: 0 auto;
     padding: 10px;
   }
   
-  h1 {
+  .tea-container h1 {
     font-weight: 600;
-    text-align: center;
+    text-align: left;
   }
   
-  .cart-items,
-  .products {
+  .tea-container p {
+    text-justify: center;
+  }
+  
+  .tea-items {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    grid-template-columns: repeat(3, 1fr); /* Three items per row */
     grid-gap: 20px;
   }
   
-  .cart-item,
-  .product {
+  .tea-item {
+    background-color: #ffffff;
     border: 1px solid #ddd;
     border-radius: 8px;
-    overflow: hidden;
-    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden; /* Hide overflowing content */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Add box shadow for depth */
   }
   
-  .cart-item img,
-  .product img {
+  .tea-item img {
     width: 100%;
     height: 35vh;
-    border-radius: 8px 8px 0 0;
+    border-radius: 8px 8px 0 0; /* Rounded corners for top */
   }
   
-  .item-details,
-  .product h3 {
+  .item-details {
     padding: 15px;
   }
   
-  .item-details h4,
-  .product h3 {
-    margin-top: 0;
-  }
-  
-  .item-details p,
-  .product h3 {
+  .item-details p {
     margin: 5px 0;
   }
   
-  .item-options,
-  .product .item-options {
+  .item-options {
     display: flex;
     align-items: center;
-    justify-content: center;
+    justify-content: center; 
   }
   
-  .item-options input[type="number"],
-  .product .item-options input[type="number"] {
+  .item-options input[type="number"] {
     width: 60px;
     padding: 8px;
     border: 1px solid #ccc;
@@ -63,8 +56,7 @@
     margin-right: 10px;
   }
   
-  .item-options button,
-  .product .item-options button {
+  .item-options button {
     border: none;
     background-color: #000000;
     color: #fff;
@@ -73,8 +65,8 @@
     cursor: pointer;
   }
   
-  .item-options button:hover,
-  .product .item-options button:hover {
+  .item-options button:hover {
     text-decoration: underline;
+    background-color: #1a4415;
   }
   
