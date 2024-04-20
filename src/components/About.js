@@ -1,6 +1,6 @@
 import React from 'react';
-import './About.css'; // Import CSS file
-import profileImage from "../images/profile.jpg"; // Import the image
+import './About.css'; 
+import farmers from '../images/farmers.jpg';
 
 const About = (props) => {
     return (
@@ -33,7 +33,7 @@ const About = (props) => {
                         <img src="soil-image3.jpg" alt="SOIL Store" className="img-fluid right-img" />
                     </div>
                     <div className="box-container">
-                        <img src="soil-image4.jpg" alt="SOIL Store" className="img-fluid left-img" />
+                        <img src="farmers.jpg" alt="SOIL Store" className="img-fluid left-img" />
                         <div className="box">
                             <p>
                                 To address these challenges, SOIL has secured funding to revamp its website experience. The new website aims to enhance user engagement, provide online shopping capabilities, and offer a seamless experience for customers.

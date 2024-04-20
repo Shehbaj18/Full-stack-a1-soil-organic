@@ -40,8 +40,7 @@ function Login() {
             background-image: url(${loginImage});
             background-size: cover;
             background-position: center;
-            padding: 20px;
-            margin: 0;
+            
             font-family: sans-serif;
           }
         `}
