@@ -66,21 +66,39 @@ function ShoppingCart({ cartItems, setCartItems }) {
     }
   }, []);
 
-  const addItemToCart = (productName, quantity) => {
-    console.log('Adding item to cart:', productName, quantity);
-    const newItem = { name: productName, price: productPrices[productName], quantity: quantity };
-    const updatedCartItems = [...cartItems, newItem];
-
+  const addItemToCart = (productName, quantityToAdd) => {
+    console.log('Adding item to cart:', productName, quantityToAdd);
+    const existingItemIndex = cartItems.findIndex(item => item.name === productName);
+    let updatedCartItems = [];
+  
+    if (existingItemIndex >= 0) {
+      // Item already exists in the cart, update its quantity
+      const updatedItem = {
+        ...cartItems[existingItemIndex],
+        quantity: cartItems[existingItemIndex].quantity + quantityToAdd
+      };
+      updatedCartItems = [
+        ...cartItems.slice(0, existingItemIndex),
+        updatedItem,
+        ...cartItems.slice(existingItemIndex + 1)
+      ];
+    } else {
+      // Item does not exist in the cart, add as new item
+      const newItem = { name: productName, price: productPrices[productName], quantity: quantityToAdd };
+      updatedCartItems = [...cartItems, newItem];
+    }
+  
     // Store updated cart items in local storage
     localStorage.setItem('cartItems', JSON.stringify(updatedCartItems));
-
+  
     setCartItems(updatedCartItems);
-    setQuantity({ ...quantity, [productName]: '' });
-    setSuccessMessage(`Added ${quantity} ${productName}(s) to cart`);
+    setQuantity({ ...quantity, [productName]: '' }); // Reset the input field for this product
+    setSuccessMessage(`Added ${quantityToAdd} ${productName}(s) to cart`);
     setTimeout(() => {
       setSuccessMessage('');
     }, 3000);
   };
+  
 
   const handleCheckCart = () => {
     history.push('/cart');
