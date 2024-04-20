@@ -41,7 +41,6 @@ function Login() {
           });
             background-size: cover;
             background-position: center;
-          
           }
         `}
       </style>
