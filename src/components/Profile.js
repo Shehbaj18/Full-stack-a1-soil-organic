@@ -66,7 +66,6 @@ function Profile() {
             background-image: url(${profileImage});
             background-size: cover;
             background-position: center;
-            padding: 20px;
             margin: 0;
             font-family: sans-serif;
           }
