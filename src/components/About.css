@@ -1,34 +1,33 @@
-/* About.css */
+.box-container, .box-container-reverse {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px; /* Add space between each paragraph block */
+}
 
-.box-container {
-    position: relative;
+.box-container-reverse {
+    flex-direction: row-reverse;
 }
 
 .box {
     padding: 20px;
-    margin-bottom: 20px;
     background-color: #f0f0f0;
     border-radius: 8px;
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    flex: 1; /* Ensure the box takes up only the necessary space */
 }
 
 .box p {
     margin-bottom: 0; /* Remove default bottom margin for paragraphs */
 }
 
-.right-img,
-.left-img {
-    position: absolute;
-    top: 0;
-    bottom: 0;
-    width: 100%;
-    z-index: -1;
+/* Adjust the image styles to work with flexbox instead of absolute positioning */
+.right-img, .left-img {
+    max-width: 50%; /* Limit image width to half of the container */
+    margin-left: 20px; /* Add some space between the text and the image */
 }
 
-.right-img {
-    right: -20px; /* Adjust the positioning as needed */
-}
-
-.left-img {
-    left: -20px; /* Adjust the positioning as needed */
+.box-container-reverse .right-img, .box-container-reverse .left-img {
+    margin-left: 0;
+    margin-right: 20px; /* Add space on the right for reversed containers */
 }
