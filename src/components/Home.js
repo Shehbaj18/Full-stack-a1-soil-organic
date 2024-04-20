@@ -21,8 +21,8 @@ function Home() {
           <div className="row">
             <div className = "banner-details">
               <h1 className="text1">Shop Fresh Produce</h1>
-              <h2>Content for the second section goes here.</h2>
-              <Link className="button" to ="./Shop">Explore More</Link>
+              <h2>Looking for fresh and healthy vegggetables? Visit our store or shop online today! </h2>
+              <Link className="button" to ="./Shop/vegetables">Buy Veggies</Link>
             </div>
           </div>
         </div>
@@ -31,8 +31,8 @@ function Home() {
         <div className ="container-xx3">
           <div className="row">
             <div className = "banner-details">
-              <h1 className="text1">Create Your Custom Meal Plan</h1>
-              <h2>Content for the second section goes here.</h2>
+              <h1 className="text1">Personalised Nutrition, Tailored for You</h1>
+              <h2>Create custom meal plans to suit your lifestyle. Hundreds of healthy recipes to choose from!</h2>
               <Link className="button" to ="./Shop">Create now</Link>
             </div>
           </div>
@@ -42,8 +42,8 @@ function Home() {
         <div className ="container-xx4">
           <div className="row">
             <div className = "banner-details">
-              <h1 className="text1">Our Seminars</h1>
-              <h2>Learn how to live healthy!</h2>
+              <h1 className="text1">Beyond Fresh: Cultivating Knowledge, Nourishing Communities</h1>
+              <h2>Learn more about eating healthy. Dive into the world of small-scale farming and grow your own food!</h2>
               <Link className="button" to ="./Seminars">Discover Now</Link>
             </div>
           </div>

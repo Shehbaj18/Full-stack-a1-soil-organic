@@ -3,21 +3,9 @@
 .banner1{
   padding: 20vh;
   align-items: center;
-  background-image: url(../images/homeb1.jpg);
+  background-image: url(../images/homeb2.jpg);
   background-size: cover;
   text-align: center;
-}
-
-.banner1 h1{
-  color: rgb(255, 255, 255);
-  font-weight: 600;
-}
-
-.banner1 h2{
-  color: rgb(255, 255, 255);
-  font-size: 20px;
-  margin-bottom: 50px;
-
 }
 
 /* Banner2 Styling */
@@ -29,25 +17,12 @@
   background-size: cover;
 }
 
-
-.banner2 h1{
-  color: rgb(0, 0, 0);
-  font-weight: 600;
-}
-
-.banner2 h2{
-  color: rgb(0, 0, 0);
-  font-size: 20px;
-  margin-bottom: 50px;
-}
-
-
 /* Banner3 Styling */
 
 .banner3{
   padding: 20vh;
   align-items: center;
-  background-image: url(../images/meals.jpg);
+  background-image: url(../images/banner3.jpg);
   background-size: cover;
   text-align: center;
 }
@@ -70,8 +45,22 @@
   padding: 10px;
   color: rgb(255, 255, 255);
   font-size: 20px;
+  text-decoration: none;
 }
 
 .button:hover {
   text-decoration: underline; 
+}
+
+/* General Text Styling */
+
+ h1{
+  color: rgb(0, 0, 0);
+  font-weight: 600;
+}
+
+ h2{
+  color: rgb(0, 0, 0);
+  font-size: 20px;
+  margin-bottom: 50px;
 }
