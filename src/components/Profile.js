@@ -65,14 +65,12 @@ function Profile() {
           body {
             background-image: url(${profileImage});
             background-size: cover;
-            background-position: center;
-            margin: 0;
-            font-family: sans-serif;
+            background-position: center; 
           }
         `}
       </style>
       <div className="container-profile">
-        <h2 className="mt-4">Profile</h2>
+        <h2 className="mt-4"></h2>
         {successMessage && <div className="alert alert-success">{successMessage}</div>}
         {userData ? (
           <div className="profile">

@@ -2,7 +2,7 @@
 import React, { useState, useEffect } from 'react';
 import { Button, Alert } from 'react-bootstrap';
 import { useHistory } from 'react-router-dom';
-import './Tea.css'; // Import the CSS file for styling
+import './tea.css'; // Import the CSS file for styling
 import ShoppingCart from './ShoppingCart';
 
 // Import images for tea and coffee items
