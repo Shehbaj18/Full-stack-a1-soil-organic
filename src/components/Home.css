@@ -1,7 +1,8 @@
-/* Banner1 Styling */
+
 
 .banner1{
   padding: 20vh;
+
   align-items: center;
   background-image: url(../images/homeb2.jpg);
   background-size: cover;
