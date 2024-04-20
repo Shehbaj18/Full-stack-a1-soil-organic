@@ -1,7 +1,6 @@
-// About.js
-
 import React from 'react';
 import './About.css'; // Import CSS file
+import profileImage from "../images/profile.jpg"; // Import the image
 
 const About = (props) => {
     return (
