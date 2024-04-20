@@ -1,37 +1,77 @@
-.banner-details{
-  background-image: url(../images/homeb1.jpg);
-  background-position: centre;
-  background-size: cover;
-  width: 100%;
-  height: 70vh;
+/* Banner1 Styling */
+
+.banner1{
+  padding: 20vh;
   align-items: center;
-  justify-content:center ;
+  background-image: url(../images/homeb1.jpg);
+  background-size: cover;
+  text-align: center;
 }
 
-h1{
+.banner1 h1{
+  color: rgb(255, 255, 255);
   font-weight: 600;
-  font-size: 45px;
-  color: #ffffff;
-  margin-top: 100px;
-  margin-left: 50px;
-  margin-right: 50px;
-
 }
 
-
-h2{
-  font-weight: 400;
-  font-size: 30px;
-  color: #ffffff;
+.banner1 h2{
+  color: rgb(255, 255, 255);
+  font-size: 20px;
   margin-bottom: 50px;
 
 }
 
-.button{
-  padding: 10px;
+/* Banner2 Styling */
+
+.banner2{
+  padding: 20vh;
+  text-align: left;
+  background-color: rgb(255, 238, 179); 
+  background-size: cover;
+}
+
+
+.banner2 h1{
+  color: rgb(0, 0, 0);
+  font-weight: 600;
+}
+
+.banner2 h2{
+  color: rgb(0, 0, 0);
   font-size: 20px;
-  border-radius: 10px;
-  color: #b71818;
-  background-color: #0b0707;
-  margin-top: 50px;
+  margin-bottom: 50px;
+}
+
+
+/* Banner3 Styling */
+
+.banner3{
+  padding: 20vh;
+  align-items: center;
+  background-image: url(../images/meals.jpg);
+  background-size: cover;
+  text-align: center;
+}
+
+/* Banner4 Styling */
+
+.banner4{
+  padding: 20vh;
+  align-items: center;
+  background-image: url(../images/farmers.jpg);
+  background-size: cover;
+  text-align: center;
+}
+
+/* General Button Styling */
+
+.button {
+  background-color: #000000ea;
+  border-radius: 3px;
+  padding: 10px;
+  color: rgb(255, 255, 255);
+  font-size: 20px;
+}
+
+.button:hover {
+  text-decoration: underline; 
 }

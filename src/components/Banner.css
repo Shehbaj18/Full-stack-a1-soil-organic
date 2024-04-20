@@ -1,26 +1,27 @@
-.banner {
+.topbanner {
     background-color: #000000; 
     color: #ffffff; 
     font-size: 16px; 
     text-align: center;
-    padding: 8px 0; 
     display: flex;
     justify-content: center;
     align-items: center;
   }
   
-  .banner a {
+  .topbanner a {
     color: #ffffff; /* White link color */
     text-decoration: none;
+    margin-top: 10px;
+
   }
   
-  .banner a:hover {
+  .topbanner a:hover {
     text-decoration: underline;
   }
    
   
   /* Adjustments for the arrow icon */
-  .banner img {
+  .topbanner img {
     width: 16px; /* Adjust width of the arrow icon */
     height: 16px; /* Adjust height of the arrow icon */
     margin-left: 5px; /* Adjust spacing between text and icon */

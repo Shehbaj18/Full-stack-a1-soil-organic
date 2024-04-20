@@ -6,7 +6,7 @@ import logo from '../images/right.png';
 
 function Banner() {
   return (
-    <banner className="banner">
+    <banner className="topbanner">
        <ul className="nav-item">
             <Link className="nav-link" to="/specials">See what's on SPECIALS this week
               <img src={logo} alt="Arrow" />
