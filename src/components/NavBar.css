@@ -1,5 +1,5 @@
 .navbar {
-  background-color: #fff0a6; /* Dark background color */
+  background-color: #faffb1; /* Dark background color */
 }
 
 .navbar-brand {
@@ -12,12 +12,12 @@
 }
 
 .navbar-nav .nav-link {
-  color: #000000; /* White text color */
-  font-size: 1rem; /* Set font size */
+  color: #000000; 
+  font-size: 1rem; 
 }
 
 .dropdown-menu {
-  background-color: #fff0a6; /* Dark background color */
+  background-color: #faffb1; /* Dark background color */
 }
 
 /* Style for the dropdown items */
@@ -45,7 +45,7 @@
 
 /* Style for button hover */
 .navbar .btn:hover {
-  background-color: rgba(57, 76, 41, 0.334); /* Semi-transparent white on hover */
+  background-color: rgba(57, 76, 41, 0.334); 
 }
 
 .navbar .btn-primary {

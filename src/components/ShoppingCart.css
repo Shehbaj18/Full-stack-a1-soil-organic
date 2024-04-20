@@ -4,9 +4,13 @@
   padding: 10px;
 }
 
-h1{
+.shopping-cart-container h1{
   font-weight: 600;
   text-align: left;
+}
+
+.shopping-cart-container p{
+  text-justify: center;
 }
 
 .cart-items {
@@ -16,6 +20,7 @@ h1{
 }
 
 .cart-item {
+  background-color: #ffffff;
   border: 1px solid #ddd;
   border-radius: 8px;
   overflow: hidden; /* Hide overflowing content */
@@ -30,10 +35,6 @@ h1{
 
 .item-details {
   padding: 15px;
-}
-
-.item-details h4 {
-  margin-top: 0;
 }
 
 .item-details p {
@@ -66,4 +67,5 @@ h1{
 
 .item-options button:hover {
   text-decoration: underline;
+  background-color: #1a4415;
 }
