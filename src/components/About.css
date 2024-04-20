@@ -1,27 +1,85 @@
-.box-container {
-    display: flex;
-    align-items: center;
-    justify-content: space-between; /* Ensures content and image are spaced out */
-    flex-direction: row; /* Default direction, content on the left, image on the right */
-    margin-bottom: 20px;
+/* About.css */
+
+/* General styles */
+.container1,
+.container2,
+.container3,
+.container4 {
+  padding: 20px;
 }
 
-.box-container-reverse {
-    flex-direction: row-reverse; /* Reverses the order, image on the left, content on the right */
+.text1,
+.text2,
+.text3,
+.text4 {
+  padding: 20px;
 }
 
-.box {
-    padding: 20px;
-    background-color: #f0f0f0;
-    border-radius: 8px;
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-    flex: 1; /* Adjust this value as needed to control the box size */
-    margin: 0 20px; /* Adds spacing between the box and the image */
+.text1 h1,
+.text2 h1,
+.text3 h1,
+.text4 h1 {
+  font-size: 24px;
+  margin-bottom: 10px;
 }
 
+.text1 h2,
+.text2 h2,
+.text3 h2,
+.text4 h2 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.text1 p,
+.text2 p,
+.text3 p,
+.text4 p {
+  font-size: 16px;
+}
+
+/* Image styles */
 .img-fluid {
-    flex: 1; /* Adjust this value as needed to control the image size */
-    max-width: 50%; /* Adjust max-width to control the image size */
-    height: auto; /* Maintain aspect ratio */
-    margin: 0 20px; /* Adds spacing between the image and the box */
+  max-width: 100%;
+  height: auto;
+}
+
+/* Box styles */
+.box1,
+.box2,
+.box3,
+.box4 {
+  margin-bottom: 40px;
+}
+
+/* Box 1: Text on the left, image on the right */
+.container1 {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Box 2: Image on the left, text on the right */
+.container2 {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Box 3: Text on the left, image on the right */
+.container3 {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Box 4: Image on the left, text on the right */
+.container4 {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: space-between;
+  align-items: center;
 }
