@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import { Form, Button, Alert } from "react-bootstrap";
 import { useHistory, Link } from "react-router-dom"; // Import Link from react-router-dom
-import loginImage from "../images/login.jpg"; // Import the image
+import profileImage from "../images/profile.jpg"; // Import the image
 
 function Login() {
   const [emaillog, setEmaillog] = useState("");
@@ -37,11 +37,10 @@ function Login() {
       <style>
         {`
           body {
-            background-image: url(${loginImage});
+            background-image: url(${profileImage});
+          });
             background-size: cover;
             background-position: center;
-            
-            font-family: sans-serif;
           }
         `}
       </style>

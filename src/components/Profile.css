@@ -1,48 +1,53 @@
 
 .container-profile {
-  /* Additional styles for the container */
-  border-radius: 8px;
-  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
-  width: 400px; /* Adjust the width as needed */
-  margin: auto; /* Center horizontally */
-}
-
-.container-profile h2 {
-  text-align: center;
-  color: white; /* Add this line to change the color to white */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 75vh;
 }
 
 .profile {
-  background-color: white; /* Set the background color to white */
+  background-color: rgba(255, 255, 255, 0.8); /* White background with some transparency */
+  padding: 50px;
+  border-radius: 10px;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1); /* Soft shadow effect */
 }
 
-.profile form {
-  margin-bottom: 20px;
+.profile h2 {
+  text-align: center;
+  font-size: 24px; /* Increase font size */
+}
+
+.profile p {
+  margin-bottom: 10px;
+  font-size: 18px; /* Increase font size */
 }
 
 .profile .form-group {
-  margin-bottom: 15px;
+  margin-bottom: 20px;
 }
 
-.profile label {
-  font-weight: bold;
+.profile .btn-group {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  border-radius: 5px;
+
 }
 
-.profile input[type="text"],
-.profile input[type="email"],
-.profile input[type="tel"],
-.profile select {
-  width: 100%;
-  padding: 8px;
-  border: 1px solid #ccc;
-  border-radius: 4px;
-  box-sizing: border-box;
+.profile .btn-group .btn {
+  padding: 10px;
+  margin: 20px;
+  flex: 1; 
+  font-size: 18px;
+  border-radius: 5px;
 }
 
-.profile button {
-  margin-right: 10px;
+.profile .user-icon {
+  text-align: center;
 }
 
 .alert {
+  text-align: center;
   margin-bottom: 20px;
 }
