@@ -1,4 +1,3 @@
-// ShoppingCart.js
 import React, { useState, useEffect } from 'react';
 import { Button, Alert } from 'react-bootstrap';
 import { useHistory } from 'react-router-dom';
@@ -124,7 +123,7 @@ function ShoppingCart({ cartItems, setCartItems }) {
                   value={quantity[productName] || ''}
                   onChange={(e) => setQuantity({ ...quantity, [productName]: e.target.value })}
                 />
-                <Button variant="primary" onClick={() => addItemToCart(productName, quantity[productName] || 1)}>
+                <Button variant="primary" onClick={() => addItemToCart(productName, parseInt(quantity[productName] || 1))}>
                   Add
                 </Button>
               </div>

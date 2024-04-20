@@ -52,37 +52,61 @@ const itemImages = {
   GreenTea: greenTea,
   Lamb: lamb
 };
-
 function Cart() {
-  const history = useHistory(); // Initialize useHistory
+  const history = useHistory();
 
   const [cartItems, setCartItems] = useState([]);
 
   useEffect(() => {
-    // Fetch cart items from local storage and set the state
     const storedCartItems = JSON.parse(localStorage.getItem('cartItems'));
     if (storedCartItems) {
       setCartItems(storedCartItems);
     }
   }, []);
 
-  // Function to get the image for each item
   const getImageForItem = (itemName) => {
-    // Return the image path from the mapping, or a default image if not found
-    return itemImages[itemName] || 'path/to/default/image.jpg'; // Provide a default image path
+    return itemImages[itemName] || 'path/to/default/image.jpg';
   };
 
   const handleCheckout = () => {
-    history.push('/checkout'); // Navigate to checkout page
+    history.push('/checkout');
   };
 
-  // Function to calculate the total price of items in the cart
+  const handleAddItem = (itemName) => {
+    const itemIndex = cartItems.findIndex(item => item.name === itemName);
+    if (itemIndex !== -1) {
+      const updatedCartItems = [...cartItems];
+      updatedCartItems[itemIndex].quantity += 1;
+      setCartItems(updatedCartItems);
+    }
+  };
+
+  const handleRemoveItem = (itemName) => {
+    const itemIndex = cartItems.findIndex(item => item.name === itemName);
+    if (itemIndex !== -1) {
+      const updatedCartItems = [...cartItems];
+      if (updatedCartItems[itemIndex].quantity > 1) {
+        updatedCartItems[itemIndex].quantity -= 1;
+        setCartItems(updatedCartItems);
+      } else {
+        // If quantity is 1, remove the item from the cart
+        const filteredCartItems = updatedCartItems.filter(item => item.name !== itemName);
+        setCartItems(filteredCartItems);
+      }
+    }
+  };
+
+  const handleEmptyCart = () => {
+    setCartItems([]);
+    localStorage.removeItem('cartItems');
+  };
+
   const calculateTotalPrice = () => {
     let totalPrice = 0;
     cartItems.forEach(item => {
       totalPrice += item.price * item.quantity;
     });
-    return totalPrice.toFixed(2); // Rounded to two decimal places
+    return totalPrice.toFixed(2);
   };
 
   return (
@@ -97,11 +121,17 @@ function Cart() {
                 <div>
                   <div><strong>{item.name}</strong> - ${item.price} each</div>
                   <div>Quantity: {item.quantity}</div>
+                  <div>
+                    <button style={{ marginRight: "10px" }} onClick={() => handleAddItem(item.name)}>+</button>
+                    <button style={{ marginRight: "10px" }} onClick={() => handleRemoveItem(item.name)}>-</button>
+                  </div>
                 </div>
               </li>
             ))}
           </ul>
-          <button onClick={handleCheckout}>Proceed to Checkout</button>
+          <p>Total: ${calculateTotalPrice()}</p>
+          <button style={{ marginRight: "10px" }} onClick={handleCheckout}>Proceed to Checkout</button>
+          <button onClick={handleEmptyCart}>Empty Cart</button>
         </div>
       ) : (
         <p>Your cart is empty.</p>

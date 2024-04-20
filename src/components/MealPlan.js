@@ -2,6 +2,7 @@ import React, { useState, useEffect } from "react";
 import { useHistory } from "react-router-dom";
 import MealList from "./MealList";
 import "./MealPlan.css";
+import mealsImage from "../images/meals.jpg"; // Import the new image
 
 function MealPlan() {
   const [age, setAge] = useState('');
@@ -20,7 +21,6 @@ function MealPlan() {
       history.push("/login"); // Redirect to login page if user data is not found
     }
   }, [history]);
-
 
   function calculateBMR(age, weight, height, gender) {
     if (gender === 'male') {
@@ -44,7 +44,6 @@ function MealPlan() {
       case 'moderately active':
         activityFactor = 1.55;
         break;
-
       case 'extra active':
         activityFactor = 1.9;
         break;
@@ -127,7 +126,7 @@ function MealPlan() {
   }
 
   return (
-    <div className="meal-plan-container">
+    <div className="meal-plan-container" style={{ backgroundImage: `url(${mealsImage})` }}>
       <form className="meal-plan-form" onSubmit={handleSubmit}>
         <div className="form-group">
           <label htmlFor="age">Age:</label>
@@ -156,7 +155,6 @@ function MealPlan() {
             <option value="sedentary">Sedentary</option>
             <option value="lightly active">Lightly Active</option>
             <option value="moderately active">Moderately Active</option>
-         
             <option value="extra active">Extra Active</option>
           </select>
         </div>
