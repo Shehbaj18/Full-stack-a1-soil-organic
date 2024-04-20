@@ -8,9 +8,9 @@ function Home() {
       <div className ="container-xx1">
         <div className="row">
           <div className = "banner-details">
-            <h1 className="text1">Bringing Premium organic food to Melbourne</h1>
-            <h2>Shop Local</h2>
-            <Link className="button">Shop Now</Link>
+            <h1 className="text1">MAKING MELBOURNE LOCAL</h1>
+            <h2>Connecting Melbourne to local farmers to provide the best quality fresh produce.</h2>
+            <Link className="button" to ="./Shop">Shop Now</Link>
 
 
           </div>
