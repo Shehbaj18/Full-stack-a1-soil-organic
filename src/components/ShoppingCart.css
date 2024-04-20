@@ -69,3 +69,15 @@
   text-decoration: underline;
   background-color: #1a4415;
 }
+
+.shopping-cart-container button {
+  margin: 10px 10px 10px;
+  padding: 10px;
+  border: none;
+  background-color: #000000;
+}
+
+.shopping-cart-container button:hover {
+  text-decoration: underline;
+  background-color: #1a4415;
+}
