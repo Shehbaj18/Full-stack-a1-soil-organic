@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { BrowserRouter as Router, Switch, Route } from 'react-router-dom';
 import Banner from './components/Banner';
 import NavBar from './components/NavBar';
@@ -11,7 +11,9 @@ import Shop from './components/Shop';
 import Seminars from './components/Seminars';
 import Specials from './components/specials';
 import MealPlan from './components/MealPlan';
-import Footer from './components/footer'; 
+import Cart from './components/Cart'; 
+import Checkout from './components/checkout'; // Import the Checkout component
+import Footer from './components/footer'; // Corrected the import path for Footer
 
 function App() { 
   return (
@@ -39,19 +41,20 @@ function App() {
             <Route exact path="/shop">
               <Shop />
             </Route>
-            {/* <Route exact path="/Seminars">
-              <Seminars /> */}
-            {/* </Route> */}
+            <Route exact path="/cart"> {/* Route for the Cart component */}
+              <Cart />
+            </Route>
             <Route exact path="/specials">
               <Specials />
             </Route>
             <Route exact path="/mealplan">
               <MealPlan />
             </Route>
-          
-     
+            {/* Route for the Checkout component */}
+            <Route exact path="/checkout">
+              <Checkout />
+            </Route>
           </Switch>
-          
         </div>
         <Footer />
       </Router>

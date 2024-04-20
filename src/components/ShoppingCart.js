@@ -1,33 +1,79 @@
-import React, { useState } from 'react';
+// ShoppingCart.js
+import React, { useState, useEffect } from 'react';
 import { Button, Alert } from 'react-bootstrap';
+import { useHistory } from 'react-router-dom';
 import './ShoppingCart.css';
-import logo from '../images/organic tea.png';
+import apples from '../images/food/apples.jpg';
+import avacado from '../images/food/avocado.jpg';
+import blueberries from '../images/food/blueberries.jpg';
+import capsicum from '../images/food/capsicum.jpg';
+import eggplant from '../images/food/eggplant.jpg';
+import eggs6 from '../images/food/eggs6.jpg';
+import eggs12 from '../images/food/eggs12.jpg';
+import fullCreamMilk from '../images/food/FCmilk.png';
+import lettuce from '../images/food/lettuce.jpg';
+import lowFatMilk from '../images/food/LFmilk.png';
+import oatMilk from '../images/food/Oatmilk.png';
+import onions from '../images/food/onions.jpg';
+import potatoes from '../images/food/potatoes.jpg';
+import raspberries from '../images/food/raspberries.jpg';
+import redBell from '../images/food/redbell.jpg';
+import strawberries from '../images/food/strawberries.jpg';
+import tomatoes from '../images/food/tomatoes.jpg';
 
 function ShoppingCart({ cartItems, setCartItems }) {
   const [quantity, setQuantity] = useState({});
   const [successMessage, setSuccessMessage] = useState('');
+  const history = useHistory();
 
   const productPrices = {
-    'Organic Tea': 15,
-    'Organic Coffee': 18,
-    'Organic Meat': 15,
-    'Organic Beef': 20,
-    'Organic Milk': 16,
-    'Organic Cheese': 12
+    Apple: 2,
+    Avocado: 3,
+    Blueberries: 5,
+    Capsicum: 2.5,
+    Eggplant: 2,
+    Eggs6: 4,
+    Eggs12: 7,
+    'Full Cream Milk': 3.5,
+    Lettuce: 2,
+    'Low Fat Milk': 3,
+    'Oat Milk': 4,
+    Onions: 1.5,
+    Potatoes: 2,
+    Raspberries: 4.5,
+    'Red Bell': 2.5,
+    Strawberries: 5,
+    Tomatoes: 1.8
   };
+
+  useEffect(() => {
+    // Load cart items from local storage on component mount
+    const storedCartItems = JSON.parse(localStorage.getItem('cartItems'));
+    if (storedCartItems) {
+      setCartItems(storedCartItems);
+    }
+  }, []);
 
   const addItemToCart = (productName, quantity) => {
     console.log('Adding item to cart:', productName, quantity);
     const newItem = { name: productName, price: productPrices[productName], quantity: quantity };
     const updatedCartItems = [...cartItems, newItem];
-  
-    setCartItems(updatedCartItems); // Update cartItems state
-    setQuantity({ ...quantity, [productName]: '' }); // Reset the quantity for the added item
+
+    // Store updated cart items in local storage
+    localStorage.setItem('cartItems', JSON.stringify(updatedCartItems));
+
+    setCartItems(updatedCartItems);
+    setQuantity({ ...quantity, [productName]: '' });
     setSuccessMessage(`Added ${quantity} ${productName}(s) to cart`);
     setTimeout(() => {
       setSuccessMessage('');
     }, 3000);
   };
+
+  const handleCheckCart = () => {
+    history.push('/cart');
+  };
+
   return (
     <div className="shopping-cart-container">
       <h2>Shop All</h2>
@@ -35,7 +81,7 @@ function ShoppingCart({ cartItems, setCartItems }) {
       <div className="cart-items">
         {Object.keys(productPrices).map((productName, index) => (
           <div className="cart-item" key={index}>
-            {productName === 'Organic Tea' && <img src={logo} alt={productName} />}
+            <img src={getImage(productName)} alt={productName} />
             <div className="item-details">
               <h4>{productName}</h4>
               <p>Price: ${productPrices[productName]}</p>
@@ -54,8 +100,50 @@ function ShoppingCart({ cartItems, setCartItems }) {
           </div>
         ))}
       </div>
+      <Button variant="secondary" onClick={handleCheckCart}>Check Cart</Button>
     </div>
   );
+}
+
+function getImage(productName) {
+  switch (productName) {
+    case 'Apple':
+      return apples;
+    case 'Avocado':
+      return avacado;
+    case 'Blueberries':
+      return blueberries;
+    case 'Capsicum':
+      return capsicum;
+    case 'Eggplant':
+      return eggplant;
+    case 'Eggs6':
+      return eggs6;
+    case 'Eggs12':
+      return eggs12;
+    case 'Full Cream Milk':
+      return fullCreamMilk;
+    case 'Lettuce':
+      return lettuce;
+    case 'Low Fat Milk':
+      return lowFatMilk;
+    case 'Oat Milk':
+      return oatMilk;
+    case 'Onions':
+      return onions;
+    case 'Potatoes':
+      return potatoes;
+    case 'Raspberries':
+      return raspberries;
+    case 'Red Bell':
+      return redBell;
+    case 'Strawberries':
+      return strawberries;
+    case 'Tomatoes':
+      return tomatoes;
+    default:
+      return null;
+  }
 }
 
 export default ShoppingCart;
