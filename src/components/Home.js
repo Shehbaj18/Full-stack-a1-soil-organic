@@ -9,6 +9,9 @@ function Home() {
         <div className="row">
           <div className = "banner-details">
             <h1 className="text1">Bringing Premium organic food to Melbourne</h1>
+            <h2>Shop Local</h2>
+            <Link className="button">Shop Now</Link>
+
 
           </div>
         </div>
