@@ -11,17 +11,14 @@ import Shop from './components/Shop';
 import Seminars from './components/Seminars';
 import Specials from './components/specials';
 import MealPlan from './components/MealPlan';
-<<<<<<< HEAD
-import Cart from './components/Cart'; 
+import Cart from './components/cart'; 
 import Checkout from './components/checkout'; // Import the Checkout component
 import Footer from './components/footer'; // Corrected the import path for Footer
 import Summary from './components/summary';
-=======
 import Cart from './components/cart'; 
 import Checkout from './components/checkout'; 
 import Footer from './components/footer';
 
->>>>>>> ab97045bf0c97c89b38ddb63861839c1ca43eeb3
 function App() { 
   return (
     <>
