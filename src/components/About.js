@@ -8,11 +8,24 @@ const About = (props) => {
         return index % 2 === 0 ? "box-container" : "box-container box-container-reverse";
     };
 
-    // Array of paragraphs (for demonstration, you might have this data coming from props or state)
+    // New content for SOIL Organics
     const paragraphs = [
-        "The COVID-19 pandemic has brought significant challenges to many businesses, especially small-medium scale retailers like SOIL. SOIL, an organic food grocer in Melbourne, has been dedicated to providing premium organic fresh food to the community. Beyond just selling groceries, SOIL conducts face-to-face seminars on diet, nutrition, and small-scale organic farming, aiming to educate and engage with its customers.",
-        "However, SOIL has been struggling to keep up with the changing landscape, particularly in the online space. With an outdated website and limited online capabilities, SOIL has faced tough competition from online food businesses. These competitors offer features like online shopping, forums for discussion, reviews, and home delivery, leaving SOIL behind.",
-        "To address these challenges, SOIL has secured funding to revamp its website experience. The new website aims to enhance user engagement, provide online shopping capabilities, and offer a seamless experience for customers."
+        {
+            text: "At SOIL Organics, we're rooted in a commitment to nourishing communities with premium, organic produce. As a long-standing organic food grocer in Melbourne, we've cultivated a legacy of providing fresh, high-quality food while fostering education on sustainable living practices.",
+            image: farmers
+        },
+        {
+            text: "We believe in more than just selling groceries. We're dedicated to empowering individuals to make informed choices about their health and the planet. That's why we offer face-to-face seminars on topics ranging from diet and nutrition to small-scale organic farming. At SOIL, we're committed to cultivating a deeper understanding of the impact our food choices have on our bodies and the environment.",
+            image: farmers
+        },
+        {
+            text: "Beyond being a traditional food grocer, SOIL Organics is a hub for community engagement and education. Our seminars provide a platform for learning and discussion, fostering a sense of connection among our customers. Whether you're a seasoned organic enthusiast or just starting your journey toward a healthier lifestyle, we welcome you to join us in exploring the benefits of sustainable living.",
+            image: farmers
+        },
+        {
+            text: "From farm-fresh fruits and vegetables to locally sourced pantry staples, our shelves are stocked with a curated selection of premium organic goods. We partner with local farmers and producers who share our commitment to quality and sustainability, ensuring that every item we offer meets our rigorous standards. Together, we can cultivate a healthier, more sustainable future for all.",
+            image: farmers
+        }
     ];
 
     return (
@@ -23,9 +36,9 @@ const About = (props) => {
                     {paragraphs.map((paragraph, index) => (
                         <div key={index} className={getContainerClass(index)}>
                             <div className="box">
-                                <p>{paragraph}</p>
+                                <p>{paragraph.text}</p>
                             </div>
-                            <img src={farmers} alt="SOIL Store" className={index % 2 === 0 ? "img-fluid right-img" : "img-fluid left-img"} />
+                            <img src={paragraph.image} alt="SOIL Store" className="img-fluid" />
                         </div>
                     ))}
                 </div>
