@@ -20,6 +20,12 @@ import raspberries from '../images/food/raspberries.jpg';
 import redBell from '../images/food/redbell.jpg';
 import strawberries from '../images/food/strawberries.jpg';
 import tomatoes from '../images/food/tomatoes.jpg';
+import beef from '../images/food/beef.jpg';
+import chicken from '../images/food/chicken.jpg';
+import blackTea from '../images/food/blacktea.png';
+import decafCoffee from '../images/food/decafcoffee.png';
+import greenTea from '../images/food/greentea.png';
+import lamb from '../images/food/lamb.jpg';
 
 function ShoppingCart({ cartItems, setCartItems }) {
   const [quantity, setQuantity] = useState({});
@@ -43,7 +49,13 @@ function ShoppingCart({ cartItems, setCartItems }) {
     Raspberries: 4.5,
     'Red Bell': 2.5,
     Strawberries: 5,
-    Tomatoes: 1.8
+    Tomatoes: 1.8,
+    Beef: 6,
+    Chicken: 4,
+    BlackTea: 3,
+    DecafCoffee: 5,
+    GreenTea: 3.5,
+    Lamb: 8
   };
 
   useEffect(() => {
@@ -141,6 +153,18 @@ function getImage(productName) {
       return strawberries;
     case 'Tomatoes':
       return tomatoes;
+    case 'Beef':
+      return beef;
+    case 'Chicken':
+      return chicken;
+    case 'BlackTea':
+      return blackTea;
+    case 'DecafCoffee':
+      return decafCoffee;
+    case 'GreenTea':
+      return greenTea;
+    case 'Lamb':
+      return lamb;
     default:
       return null;
   }

@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { useHistory } from 'react-router-dom'; // Import useHistory from react-router-dom
+import { useHistory } from 'react-router-dom';
 
 // Import images
 import apples from '../images/food/apples.jpg';
@@ -19,6 +19,12 @@ import raspberries from '../images/food/raspberries.jpg';
 import redBell from '../images/food/redbell.jpg';
 import strawberries from '../images/food/strawberries.jpg';
 import tomatoes from '../images/food/tomatoes.jpg';
+import beef from '../images/food/beef.jpg';
+import chicken from '../images/food/chicken.jpg';
+import blackTea from '../images/food/blacktea.png'; // Updated file extension
+import decafCoffee from '../images/food/decafcoffee.png'; // Updated file extension
+import greenTea from '../images/food/greentea.png'; // Updated file extension
+import lamb from '../images/food/lamb.jpg';
 
 // A function or object to map item names to their images
 const itemImages = {
@@ -39,6 +45,12 @@ const itemImages = {
   'Red Bell': redBell,
   Strawberries: strawberries,
   Tomatoes: tomatoes,
+  Beef: beef,
+  Chicken: chicken,
+  BlackTea: blackTea,
+  DecafCoffee: decafCoffee,
+  GreenTea: greenTea,
+  Lamb: lamb
 };
 
 function Cart() {
