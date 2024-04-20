@@ -84,5 +84,3 @@ const Tea = ({ cartItems, setCartItems }) => {
 
 export default Tea;
 
-// ShoppingCart.js
-// No changes needed here.
