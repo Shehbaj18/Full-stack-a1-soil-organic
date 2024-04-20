@@ -1,7 +1,7 @@
 import React from 'react';
 import { useLocation } from 'react-router-dom';
 // Import the itemImages mapping from your Cart component
-import { itemImages } from './cart'; // Correctly importing itemImages with the correct caseimport apples from '../images/food/apples.jpg';
+import { itemImages } from './Cart'; // Correctly importing itemImages with the correct caseimport apples from '../images/food/apples.jpg';
 import avacado from '../images/food/avocado.jpg';
 import blueberries from '../images/food/blueberries.jpg';
 import capsicum from '../images/food/capsicum.jpg';
