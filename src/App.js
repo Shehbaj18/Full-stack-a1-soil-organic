@@ -11,7 +11,7 @@ import Shop from './components/Shop';
 import Seminars from './components/Seminars';
 import Specials from './components/specials';
 import MealPlan from './components/MealPlan';
-import Cart from './components/Cart'; 
+import Cart from './components/cart'; 
 import Checkout from './components/checkout'; 
 import Footer from './components/footer';
 import Summary from './components/summary'; // Import the Summary component
