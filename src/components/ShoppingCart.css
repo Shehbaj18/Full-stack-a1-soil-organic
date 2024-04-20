@@ -4,6 +4,11 @@
   padding: 10px;
 }
 
+h1{
+  font-weight: 600;
+  text-align: left;
+}
+
 .cart-items {
   display: grid;
   grid-template-columns: repeat(3, 1fr); /* Three items per row */
@@ -38,7 +43,7 @@
 .item-options {
   display: flex;
   align-items: center;
-  justify-content: center; /* Center the button */
+  justify-content: center; 
 }
 
 .item-options input[type="number"] {

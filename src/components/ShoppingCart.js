@@ -106,7 +106,7 @@ function ShoppingCart({ cartItems, setCartItems }) {
 
   return (
     <div className="shopping-cart-container">
-      <h2>Shop All</h2>
+      <h1>Shop All</h1>
       <p>Our selection of organic groceries proudly champions local farmers and producers throughout Melbourne and Victoria. Whether you opt for a single purchase or regular delivery, enjoy complimentary shipping when you order alongside one of our organic groceries.</p>
       {successMessage && <Alert variant="success">{successMessage}</Alert>}
       <div className="cart-items">
