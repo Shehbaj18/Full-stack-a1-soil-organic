@@ -54,11 +54,12 @@ const itemImages = {
 };
 
 function Cart() {
-  const [cartItems, setCartItems] = useState([]);
   const history = useHistory(); // Initialize useHistory
 
+  const [cartItems, setCartItems] = useState([]);
+
   useEffect(() => {
-    // Fetch cart items from local storage
+    // Fetch cart items from local storage and set the state
     const storedCartItems = JSON.parse(localStorage.getItem('cartItems'));
     if (storedCartItems) {
       setCartItems(storedCartItems);
@@ -73,6 +74,15 @@ function Cart() {
 
   const handleCheckout = () => {
     history.push('/checkout'); // Navigate to checkout page
+  };
+
+  // Function to calculate the total price of items in the cart
+  const calculateTotalPrice = () => {
+    let totalPrice = 0;
+    cartItems.forEach(item => {
+      totalPrice += item.price * item.quantity;
+    });
+    return totalPrice.toFixed(2); // Rounded to two decimal places
   };
 
   return (
@@ -101,3 +111,5 @@ function Cart() {
 }
 
 export default Cart;
+
+export { itemImages };

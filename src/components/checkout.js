@@ -1,101 +1,89 @@
 import React, { useState, useEffect } from 'react';
 import { useHistory } from 'react-router-dom';
 
-function Checkout({ cartItems }) {
-  const [totalPrice, setTotalPrice] = useState(0);
-  const [creditCard, setCreditCard] = useState('');
-  const [expirationDate, setExpirationDate] = useState('');
-  const [cvv, setCVV] = useState('');
-  const [paymentError, setPaymentError] = useState('');
-  const [showSummary, setShowSummary] = useState(false);
+function Checkout() {
   const history = useHistory();
+  const [cartItems, setCartItems] = useState([]);
+  const [creditCardNumber, setCreditCardNumber] = useState('');
+  const [creditCardError, setCreditCardError] = useState('');
+  const [expiryDate, setExpiryDate] = useState('');
+  const [expiryError, setExpiryError] = useState('');
+  const [purchaseSuccess, setPurchaseSuccess] = useState(false); // State for success message
 
   useEffect(() => {
-    // Calculate total price if cartItems is not null or undefined and is not empty
-    if (cartItems && cartItems.length > 0) {
-      let totalPrice = 0;
-      cartItems.forEach(item => {
-        totalPrice += item.price * item.quantity;
-      });
-      setTotalPrice(totalPrice);
+    // Fetch cart items from local storage and set the state
+    const storedCartItems = JSON.parse(localStorage.getItem('cartItems'));
+    if (storedCartItems) {
+      setCartItems(storedCartItems);
     }
-  }, [cartItems]);
+  }, []);
+
+  // Function to calculate the total price of items in the cart
+  const calculateTotalPrice = () => {
+    let totalPrice = 0;
+    cartItems.forEach(item => {
+      totalPrice += Number(item.price) * Number(item.quantity);
+    });
+    return totalPrice.toFixed(2); // Rounded to two decimal places
+  };
+
+  // Simple credit card validation function
+  const validateCreditCard = (number) => {
+    return /^\d{16}$/.test(number); // Checks if it's a 16-digit number
+  };
+
+  // Simple expiry date validation function
+  const validateExpiryDate = (date) => {
+    return /^\d{2}\/\d{2}$/.test(date); // Checks if it's in MM/YY format
+  };
 
   const handlePayment = () => {
-    if (!isValidCreditCard(creditCard)) {
-      setPaymentError('Invalid credit card number.');
+    if (!validateCreditCard(creditCardNumber)) {
+      setCreditCardError('Invalid credit card number');
       return;
     }
 
-    // Here you can implement the logic for processing the payment
-    // For the sake of this example, we'll just simulate payment success
-    if (creditCard && expirationDate && cvv) {
-      // Simulate successful payment
-      setTimeout(() => {
-        setShowSummary(true);
-      }, 1000);
-    } else {
-      setPaymentError('Please fill out all payment details.');
-    }
-  };
-
-  const handleReturnToShop = () => {
-    // Clear cart items
-    localStorage.removeItem('cartItems');
-    // Navigate to shop page
-    history.push('/shop');
-  };
-
-  // Luhn algorithm for credit card validation
-  const isValidCreditCard = (cardNumber) => {
-    let sum = 0;
-    let doubleUp = false;
-
-    for (let i = cardNumber.length - 1; i >= 0; i--) {
-      let curDigit = parseInt(cardNumber.charAt(i));
-
-      if (doubleUp) {
-        if ((curDigit *= 2) > 9) curDigit -= 9;
-      }
-
-      sum += curDigit;
-      doubleUp = !doubleUp;
+    if (!validateExpiryDate(expiryDate)) {
+      setExpiryError('Invalid expiry date');
+      return;
     }
 
-    return sum % 10 === 0;
+    // Proceed with payment
+    // Example: Simulating a successful payment by clearing the cart and redirecting to the summary page
+    localStorage.removeItem('cartItems'); // Clear cart
+    setPurchaseSuccess(true); // Set success message to true
+    setTimeout(() => {
+      history.push({
+        pathname: '/summary',
+        state: { cartItems } // Pass cartItems as state to the Summary component
+      });
+    }, 3000); // Redirect to summary page after 3 seconds
   };
 
   return (
     <div>
-      {!showSummary ? (
-        <div>
-          <h2>Checkout</h2>
-          <div>
-            <h3>Total Price: ${totalPrice.toFixed(2)}</h3>
-          </div>
-          <div>
-            <label>Credit Card Number:</label>
-            <input type="text" value={creditCard} onChange={(e) => setCreditCard(e.target.value)} />
-          </div>
-          <div>
-            <label>Expiration Date:</label>
-            <input type="text" value={expirationDate} onChange={(e) => setExpirationDate(e.target.value)} />
-          </div>
-          <div>
-            <label>CVV:</label>
-            <input type="text" value={cvv} onChange={(e) => setCVV(e.target.value)} />
-          </div>
-          {paymentError && <p style={{ color: 'red' }}>{paymentError}</p>}
-          <button onClick={handlePayment}>Pay Now</button>
-        </div>
-      ) : (
-        <div>
-          <h2>Checkout Summary</h2>
-          <p>Payment successful!</p>
-          <p>Total Price: ${totalPrice.toFixed(2)}</p>
-          <button onClick={handleReturnToShop}>Return to Shop</button>
-        </div>
-      )}
+      <h2>Checkout</h2>
+      {purchaseSuccess && <p style={{ color: 'green' }}>Purchase successful! Redirecting to summary page...</p>} {/* Success message */}
+      <div>
+        <h3>Items in Cart:</h3>
+        <ul>
+          {Array.isArray(cartItems) && cartItems.map((item, index) => (
+            <li key={index}>{item.name} - ${item.price} x {item.quantity}</li>
+          ))}
+        </ul>
+      </div>
+      <h3>Total Price: ${calculateTotalPrice()}</h3>
+      <div>
+        <label htmlFor="creditCard">Credit Card Number:</label>
+        <input type="text" id="creditCard" value={creditCardNumber} onChange={(e) => setCreditCardNumber(e.target.value)} />
+        {creditCardError && <p style={{ color: 'red' }}>{creditCardError}</p>}
+      </div>
+      <div>
+        <label htmlFor="expiryDate">Expiry Date (MM/YY):</label>
+        <input type="text" id="expiryDate" value={expiryDate} onChange={(e) => setExpiryDate(e.target.value)} />
+        {expiryError && <p style={{ color: 'red' }}>{expiryError}</p>}
+      </div>
+      <button onClick={handlePayment}>Pay Now</button>
     </div>
   );
 }

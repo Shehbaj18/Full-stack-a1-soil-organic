@@ -12,6 +12,10 @@ import Seminars from './components/Seminars';
 import Specials from './components/specials';
 import MealPlan from './components/MealPlan';
 import Cart from './components/cart'; 
+import Checkout from './components/checkout'; // Import the Checkout component
+import Footer from './components/footer'; // Corrected the import path for Footer
+import Summary from './components/summary';
+import Cart from './components/cart'; 
 import Checkout from './components/checkout'; 
 import Footer from './components/footer';
 
@@ -53,6 +57,9 @@ function App() {
             <Route exact path="/checkout">
               <Checkout />
             </Route>
+            <Route exact path="/summary">
+  <Summary />
+</Route>
           </Switch>
         </div>
         <Footer />
