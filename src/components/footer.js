@@ -13,7 +13,7 @@ function Footer() {
         <div className="footer-section links">
           <h2>Quick Links</h2>
           <ul>
-            <li><Link to="/Home">Home</Link></li>
+            <li><Link to="/">Home</Link></li>
             <li><Link to="/Shop">Shop</Link></li>
             <li><Link to="/About">About</Link></li>
             <li><Link to="/Specials">Specials</Link></li>
