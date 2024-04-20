@@ -9,7 +9,7 @@
   }
   
   .topbanner a {
-    color: #ffffff; /* White link color */
+    color: #ffffff; 
     text-decoration: none;
     margin-top: 10px;
 
@@ -18,12 +18,9 @@
   .topbanner a:hover {
     text-decoration: underline;
   }
-   
-  
-  /* Adjustments for the arrow icon */
+     
   .topbanner img {
-    width: 16px; /* Adjust width of the arrow icon */
-    height: 16px; /* Adjust height of the arrow icon */
-    margin-left: 5px; /* Adjust spacing between text and icon */
+    width: 16px; 
+    height: 16px; 
+    margin-left: 5px; 
   }
-  
