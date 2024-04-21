@@ -18,7 +18,7 @@ function MealPlan() {
   useEffect(() => {
     const userData = localStorage.getItem("userData");
     if (!userData) {
-      history.push("/login"); // Redirect to login page if user data is not found
+      history.push("/login"); 
     }
   }, [history]);
 

@@ -58,7 +58,7 @@ function ShoppingCart({ cartItems, setCartItems }) {
   };
 
   useEffect(() => {
-    // Load cart items from local storage on component mount
+
     const storedCartItems = JSON.parse(localStorage.getItem('cartItems'));
     if (storedCartItems) {
       setCartItems(storedCartItems);
@@ -71,7 +71,7 @@ function ShoppingCart({ cartItems, setCartItems }) {
     let updatedCartItems = [];
   
     if (existingItemIndex >= 0) {
-      // Item already exists in the cart, update its quantity
+
       const updatedItem = {
         ...cartItems[existingItemIndex],
         quantity: cartItems[existingItemIndex].quantity + quantityToAdd
@@ -82,16 +82,15 @@ function ShoppingCart({ cartItems, setCartItems }) {
         ...cartItems.slice(existingItemIndex + 1)
       ];
     } else {
-      // Item does not exist in the cart, add as new item
+
       const newItem = { name: productName, price: productPrices[productName], quantity: quantityToAdd };
       updatedCartItems = [...cartItems, newItem];
     }
   
-    // Store updated cart items in local storage
     localStorage.setItem('cartItems', JSON.stringify(updatedCartItems));
   
     setCartItems(updatedCartItems);
-    setQuantity({ ...quantity, [productName]: '' }); // Reset the input field for this product
+    setQuantity({ ...quantity, [productName]: '' }); 
     setSuccessMessage(`Added ${quantityToAdd} ${productName}(s) to cart`);
     setTimeout(() => {
       setSuccessMessage('');

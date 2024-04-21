@@ -4,24 +4,24 @@ import avacado from '../images/food/avocado.jpg';
 import blueberries from '../images/food/blueberries.jpg';
 import raspberries from '../images/food/raspberries.jpg';
 import strawberries from '../images/food/strawberries.jpg';
-import './specials.css'; // Assuming your CSS is saved in Specials.css
+import './specials.css'; 
 function Specials() {
   const [specials, setSpecials] = useState([]);
 
   useEffect(() => {
-    // Load specials from localStorage on component mount
+
     const storedSpecials = JSON.parse(localStorage.getItem('specials'));
     if (storedSpecials) {
       setSpecials(storedSpecials);
     } else {
-      // Define the fruit products with their image and price
+
       const fruitSpecials = [
         { name: 'Apple', image: apples, price: 2 },
         { name: 'Avocado', image: avacado, price: 3 },
         { name: 'Blueberries', image: blueberries, price: 5 },
         { name: 'Raspberries', image: raspberries, price: 4 },
         { name: 'Strawberries', image: strawberries, price: 3 },
-        // Add other fruits here with their image and price
+
       ];
       setSpecials(fruitSpecials);
       localStorage.setItem('specials', JSON.stringify(fruitSpecials));
