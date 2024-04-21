@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { useHistory } from 'react-router-dom';
+import './checkout.css';
 
 function Checkout() {
   const history = useHistory();
@@ -57,7 +58,7 @@ function Checkout() {
   };
 
   return (
-    <div>
+    <div className="checkout-container">
       <h2>Checkout</h2>
       {purchaseSuccess && <p style={{ color: 'green' }}>Purchase successful! Redirecting to summary page...</p>} 
       <div>
