@@ -41,7 +41,19 @@ function Seminars() {
           </div>
         ))}
       </div>      
-    </div>
+    <div className="vegetable-tips-container">
+    <h2>Tips for Growing Vegetables at Home</h2>
+    <ul>
+      <li>Choose a sunny spot for your vegetable garden.</li>
+      <li>Prepare the soil by loosening it and adding compost or organic matter.</li>
+      <li>Select vegetables that are suitable for your climate and growing conditions.</li>
+      <li>Water your vegetables regularly, especially during dry periods.</li>
+      <li>Control pests and diseases by practicing good garden hygiene and using natural remedies when possible.</li>
+      <li>Harvest your vegetables when they are ripe for the best flavor and nutritional value.</li>
+    </ul>
+  </div>
+  </div>
+
   );
 }
 

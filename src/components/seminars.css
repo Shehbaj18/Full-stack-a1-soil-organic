@@ -46,21 +46,13 @@
     align-items: center;
     justify-content: center; 
   }
-  
-  .seminars-options input[type="number"] {
-    width: 60px;
-    padding: 8px;
-    border: 1px solid #ccc;
-    border-radius: 5px;
-    text-align: center;
-    margin-right: 10px;
-  }
+
   
   .seminars-options button {
     border: none;
     background-color: #000000;
     color: #fff;
-    padding: 8px 12px;
+    padding: 5px;
     border-radius: 5px;
     cursor: pointer;
   }
@@ -71,14 +63,35 @@
   }
   
   .seminars-container button {
-    margin: 10px 10px 10px;
     padding: 10px;
     border: none;
     background-color: #000000;
   }
   
-  .seminars-containeron:hover {
+  .seminars-container button:hover {
     text-decoration: underline;
     background-color: #1a4415;
+  }
+  
+.vegetable-tips-container {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #f2f2f2;
+    border-radius: 8px;
+  }
+  
+  .vegetable-tips-container h2 {
+    font-weight: 600;
+    text-align: center;
+  }
+  
+  .vegetable-tips-container ul {
+    list-style-type: none;
+    padding: 0;
+  }
+  
+  .vegetable-tips-container ul li {
+    margin-bottom: 10px;
   }
   
