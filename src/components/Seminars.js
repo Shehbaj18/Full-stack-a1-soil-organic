@@ -43,15 +43,28 @@ function Seminars() {
         ))}
       </div>      
     <div className="vegetable-tips-container">
-    <h2>Tips for Growing Vegetables at Home</h2>
+    <h1>Vegetable Gardening for Beginners</h1>
+    <h2>The Basics of Planting and Growing your Own Fresh Veggies! </h2>
     <ul>
-      <li>Choose a sunny spot for your vegetable garden.</li>
-      <li>Prepare the soil by loosening it and adding compost or organic matter.</li>
-      <li>Select vegetables that are suitable for your climate and growing conditions.</li>
-      <li>Water your vegetables regularly, especially during dry periods.</li>
-      <li>Control pests and diseases by practicing good garden hygiene and using natural remedies when possible.</li>
-      <li>Harvest your vegetables when they are ripe for the best flavor and nutritional value.</li>
+      <li>
+        <h3>1. Picking the right spot!</h3>
+        <p>Selecting an ideal location for your garden is pivotal for its success. Here are some key considerations: Ensure the spot receives 6 to 8 hours of sunlight daily, with adequate drainage to prevent waterlogging. Stability is essential; avoid windy areas that can damage plants or disrupt pollination. Additionally, prioritize nutrient-rich soil by incorporating organic matter. By choosing a suitable location, you set the foundation for healthy and thriving vegetable growth, ultimately maximizing your garden's productivity and enjoyment.</p>
+        </li>
+        <li>
+        <h3>2. What's the right pot size?</h3>
+        <p>Remember, it's wiser to take pride in a modest garden than to struggle with a sprawling one! A common mistake for beginners is overplanting, resulting in excess produce. To avoid this, plan meticulously and start small, focusing on vegetables your family enjoys. A 10' x 10' ground garden or a 4' x 4' to 4' x 8' raised bed is manageable for beginners. Larger gardens, like a 12' x 24' plot, should be approached cautiously. Remember to incorporate paths every four feet for easy access to weed and harvest without compacting the soil.</p>
+        </li>
+        <li>
+        <h3>3. Choosing your vegetables</h3>
+        <p>For beginners, choosing easy-to-grow and productive vegetables is essential. Here are the top 10 easiest vegetables to cultivate, typically best started from seeds directly in the soil. Prioritize vegetables your family enjoys and consider their availability at local stores. Be realistic about consumption and commit to caring for your plants throughout the season, especially during peak growth periods like summer. Opt for high-quality seeds to ensure successful germination and abundant harvests. Additionally, mix in pest-deterring flowers like marigolds to enhance your garden's resilience and vibrancy.</p>
+        </li>
+        <li>
+        <h3>4. When to plant your vegetable?</h3>
+        <p>Planting times vary across regions due to differing weather conditions, and each vegetable has specific temperature requirements. Consider these factors when planning your garden. Seek individual guidance for each crop to ensure optimal growth. Explore comprehensive resources for over 100 popular vegetables, herbs, and fruits, providing detailed instructions on planting, cultivation, and harvesting. These resources cover essential aspects such as watering, fertilization, and pest management, ensuring a successful gardening experience tailored to your needs.</p>
+        </li>
     </ul>
+    <h2>Good Luck Growing! </h2>
+
   </div>
   </div>
 
