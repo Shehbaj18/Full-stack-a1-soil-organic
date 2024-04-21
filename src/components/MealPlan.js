@@ -2,7 +2,7 @@ import React, { useState, useEffect } from "react";
 import { useHistory } from "react-router-dom";
 import MealList from "./MealList";
 import "./MealPlan.css";
-import mealsImage from "../images/meals.jpg"; // Import the new image
+import mealsImage from "../images/mealplan.jpg"; // Import the new image
 
 function MealPlan() {
   const [age, setAge] = useState('');
@@ -126,7 +126,7 @@ function MealPlan() {
   }
 
   return (
-    <div className="meal-plan-container" style={{ backgroundImage: `url(${mealsImage})` }}>
+    <div className="meal-plan-container">
       <form className="meal-plan-form" onSubmit={handleSubmit}>
         <div className="form-group">
           <label htmlFor="age">Age:</label>
@@ -169,8 +169,10 @@ function MealPlan() {
         </div>
         <button type="submit">Calculate Calorie Intake</button>
       </form>
-      {calories && <p>Your daily calorie intake should be approximately {calories} calories.</p>}
-      {mealData && <MealList mealData={mealData} />}
+      <div className="output-container">
+        {calories && <p>Your daily calorie intake should be approximately {calories} calories.</p>}
+        {mealData && <MealList mealData={mealData} />}
+      </div>
     </div>
   );
 }
