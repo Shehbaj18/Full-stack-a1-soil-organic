@@ -130,6 +130,7 @@ function MealPlan() {
   // Render the MealPlan component
   return (
     <div className="meal-plan-container">
+      <h1 className="meal-plan-heading">Meal Plan</h1>
       <form className="meal-plan-form" onSubmit={handleSubmit}>
         <div className="form-group">
           <label htmlFor="age">Age:</label>
