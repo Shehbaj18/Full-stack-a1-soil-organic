@@ -191,3 +191,5 @@ function getImage(productName) {
 }
 
 export default ShoppingCart;
+
+
