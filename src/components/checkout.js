@@ -35,6 +35,7 @@ function Checkout() {
     return /^\d{2}\/\d{2}$/.test(date); 
   };
 
+    // Function to handle payment process
   const handlePayment = () => {
     if (!validateCreditCard(creditCardNumber)) {
       setCreditCardError('Invalid credit card number');
@@ -49,6 +50,8 @@ function Checkout() {
     // Clear cart items from localStorage
     localStorage.removeItem('cartItems'); 
     setPurchaseSuccess(true); 
+  
+    // Redirect to summary page after 3 seconds
     setTimeout(() => {
       history.push({
         pathname: '/summary',
