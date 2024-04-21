@@ -18,26 +18,23 @@ function Login() {
       const userData = JSON.parse(storedUserData);
 
       if (emaillog === userData.email && passwordlog === userData.password) {
-
+        // Redirect to profile page 
         history.push("/profile");
       } else {
-
         setFlag(true);
       }
     } else {
-
+      // Display alert 
       setFlag(true);
     }
   }
 
   return (
     <div>
-
       <style>
         {`
           body {
             background-image: url(${profileImage});
-          });
             background-size: cover;
             background-position: center;
           }

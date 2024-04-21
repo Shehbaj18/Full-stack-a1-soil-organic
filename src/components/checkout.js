@@ -8,10 +8,10 @@ function Checkout() {
   const [creditCardError, setCreditCardError] = useState('');
   const [expiryDate, setExpiryDate] = useState('');
   const [expiryError, setExpiryError] = useState('');
-  const [purchaseSuccess, setPurchaseSuccess] = useState(false); // State for success message
+  const [purchaseSuccess, setPurchaseSuccess] = useState(false); 
 
   useEffect(() => {
-
+    // Load cart items from localStorage
     const storedCartItems = JSON.parse(localStorage.getItem('cartItems'));
     if (storedCartItems) {
       setCartItems(storedCartItems);
@@ -45,6 +45,7 @@ function Checkout() {
       return;
     }
 
+    // Clear cart items from localStorage
     localStorage.removeItem('cartItems'); 
     setPurchaseSuccess(true); 
     setTimeout(() => {

@@ -2,7 +2,7 @@ import React, { useState, useEffect } from "react";
 import { useHistory } from "react-router-dom";
 import MealList from "./MealList";
 import "./MealPlan.css";
-import mealsImage from "../images/mealplan.jpg"; // Import the new image
+import mealsImage from "../images/mealplan.jpg";
 
 function MealPlan() {
   const [age, setAge] = useState('');
@@ -18,7 +18,7 @@ function MealPlan() {
   useEffect(() => {
     const userData = localStorage.getItem("userData");
     if (!userData) {
-      history.push("/login"); 
+      history.push("/login");
     }
   }, [history]);
 
@@ -32,6 +32,7 @@ function MealPlan() {
     }
   }
 
+  // Function to calculate daily calorie 
   function calculateDailyCalories(bmr, activityLevel, healthGoals) {
     let activityFactor;
     switch (activityLevel) {
@@ -99,6 +100,7 @@ function MealPlan() {
       });
   }
 
+  // Function to handle input changes
   function handleChange(e) {
     const { name, value } = e.target;
     switch (name) {
@@ -125,6 +127,7 @@ function MealPlan() {
     }
   }
 
+  // Render the MealPlan component
   return (
     <div className="meal-plan-container">
       <form className="meal-plan-form" onSubmit={handleSubmit}>
