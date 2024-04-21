@@ -8,12 +8,12 @@ function Seminars() {
   const [seminars, setSeminars] = useState([]);
 
   useEffect(() => {
-    // Load seminars from localStorage on component mount
+
     const storedSeminars = JSON.parse(localStorage.getItem('seminars'));
     if (storedSeminars) {
         setSeminars(storedSeminars);
     } else {
-      // Define the fruit products with their image and price
+
       const seminarSpecials = [
         { name: "Gateway to Small-Scale Farming" , image: s1, price: 25, venue: '123 Swanston Street, Melbourne' },
         { name: 'Nutrition for Wellness', image: nutrition, price: 30, venue: 'Online' },

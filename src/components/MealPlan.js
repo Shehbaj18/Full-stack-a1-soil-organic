@@ -2,7 +2,7 @@ import React, { useState, useEffect } from "react";
 import { useHistory } from "react-router-dom";
 import MealList from "./MealList";
 import "./MealPlan.css";
-import mealsImage from "../images/meals.jpg"; // Import the new image
+import mealsImage from "../images/meals.jpg"; 
 
 function MealPlan() {
   const [age, setAge] = useState('');
@@ -18,7 +18,7 @@ function MealPlan() {
   useEffect(() => {
     const userData = localStorage.getItem("userData");
     if (!userData) {
-      history.push("/login"); // Redirect to login page if user data is not found
+      history.push("/login"); 
     }
   }, [history]);
 

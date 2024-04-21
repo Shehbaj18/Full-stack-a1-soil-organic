@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import { Form, Button, Alert } from "react-bootstrap";
-import { useHistory, Link } from "react-router-dom"; // Import Link from react-router-dom
-import profileImage from "../images/profile.jpg"; // Import the image
+import { useHistory, Link } from "react-router-dom"; 
+import profileImage from "../images/profile.jpg"; 
 
 function Login() {
   const [emaillog, setEmaillog] = useState("");
@@ -12,28 +12,27 @@ function Login() {
   function handleLogin(e) {
     e.preventDefault();
 
-    // Retrieve user data from local storage
     const storedUserData = localStorage.getItem("userData");
 
     if (storedUserData) {
       const userData = JSON.parse(storedUserData);
-      // Check if email and password match
+
       if (emaillog === userData.email && passwordlog === userData.password) {
-        // Redirect to the profile page upon successful login
+
         history.push("/profile");
       } else {
-        // Show alert if email or password is incorrect
+
         setFlag(true);
       }
     } else {
-      // Show alert if no user data found
+
       setFlag(true);
     }
   }
 
   return (
     <div>
-      {/* Set background image for the login page */}
+
       <style>
         {`
           body {
@@ -86,7 +85,7 @@ function Login() {
                   )}
                 </Form>
               </div>
-              {/* Add the link to the registration page */}
+
               <div className="card-footer text-center">
                 <p className="text-white mb-0">Not a member? <Link to="/register">Join now</Link></p>
               </div>

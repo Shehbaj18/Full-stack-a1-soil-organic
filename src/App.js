@@ -14,8 +14,7 @@ import MealPlan from './components/MealPlan';
 import Cart from './components/cart'; 
 import Checkout from './components/checkout'; 
 import Footer from './components/footer';
-import Summary from './components/summary'; // Import the Summary component
-import Tea from './components/Tea'; // Ensure the correct path to the Tea component
+import Summary from './components/summary';
 function App() { 
   return (
     <>
@@ -60,9 +59,7 @@ function App() {
             <Route exact path="/summary">
               <Summary />
             </Route>
-            <Route exact path="/shop/tea">
-  <Tea />
-</Route>
+          
           </Switch>
         </div>
         <Footer />

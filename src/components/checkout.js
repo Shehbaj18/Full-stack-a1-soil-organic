@@ -11,30 +11,27 @@ function Checkout() {
   const [purchaseSuccess, setPurchaseSuccess] = useState(false); // State for success message
 
   useEffect(() => {
-    // Fetch cart items from local storage and set the state
+
     const storedCartItems = JSON.parse(localStorage.getItem('cartItems'));
     if (storedCartItems) {
       setCartItems(storedCartItems);
     }
   }, []);
 
-  // Function to calculate the total price of items in the cart
   const calculateTotalPrice = () => {
     let totalPrice = 0;
     cartItems.forEach(item => {
       totalPrice += Number(item.price) * Number(item.quantity);
     });
-    return totalPrice.toFixed(2); // Rounded to two decimal places
+    return totalPrice.toFixed(2); 
   };
 
-  // Simple credit card validation function
   const validateCreditCard = (number) => {
-    return /^\d{16}$/.test(number); // Checks if it's a 16-digit number
+    return /^\d{16}$/.test(number); 
   };
 
-  // Simple expiry date validation function
   const validateExpiryDate = (date) => {
-    return /^\d{2}\/\d{2}$/.test(date); // Checks if it's in MM/YY format
+    return /^\d{2}\/\d{2}$/.test(date); 
   };
 
   const handlePayment = () => {
@@ -48,22 +45,20 @@ function Checkout() {
       return;
     }
 
-    // Proceed with payment
-    // Example: Simulating a successful payment by clearing the cart and redirecting to the summary page
-    localStorage.removeItem('cartItems'); // Clear cart
-    setPurchaseSuccess(true); // Set success message to true
+    localStorage.removeItem('cartItems'); 
+    setPurchaseSuccess(true); 
     setTimeout(() => {
       history.push({
         pathname: '/summary',
-        state: { cartItems } // Pass cartItems as state to the Summary component
+        state: { cartItems } 
       });
-    }, 3000); // Redirect to summary page after 3 seconds
+    }, 3000); 
   };
 
   return (
     <div>
       <h2>Checkout</h2>
-      {purchaseSuccess && <p style={{ color: 'green' }}>Purchase successful! Redirecting to summary page...</p>} {/* Success message */}
+      {purchaseSuccess && <p style={{ color: 'green' }}>Purchase successful! Redirecting to summary page...</p>} 
       <div>
         <h3>Items in Cart:</h3>
         <ul>

@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { useHistory } from "react-router-dom";
 import "./Profile.css";
-import profileImage from "../images/profile.jpg"; // Import the image
+import profileImage from "../images/profile.jpg"; 
 
 function Profile() {
   const [userData, setUserData] = useState(null);
@@ -15,7 +15,7 @@ function Profile() {
     if (storedUserData) {
       setUserData(JSON.parse(storedUserData));
     } else {
-      // Redirect to the login page if user data is not found
+
       history.push("/login");
     }
   }, [history]);
@@ -27,7 +27,7 @@ function Profile() {
       email: userData.email,
       phone: userData.phone,
       joinDate: userData.joinDate,
-      password: userData.password // Retain password in editData but exclude it from the form
+      password: userData.password 
     });
     setSuccessMessage("");
   };
@@ -59,7 +59,7 @@ function Profile() {
 
   return (
     <div>
-      {/* Set background image for the profile page */}
+
       <style>
         {`
           body {

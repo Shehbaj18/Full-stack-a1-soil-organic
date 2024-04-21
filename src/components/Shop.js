@@ -1,7 +1,6 @@
 import React, { useState } from 'react';
 import { useHistory } from 'react-router-dom';
 import ShoppingCart from './ShoppingCart';
-import Tea from './Tea';
 
 function Shop() {
   const history = useHistory();

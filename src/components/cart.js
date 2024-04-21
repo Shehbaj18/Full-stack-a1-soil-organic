@@ -20,12 +20,11 @@ import strawberries from '../images/food/strawberries.jpg';
 import tomatoes from '../images/food/tomatoes.jpg';
 import beef from '../images/food/beef.jpg';
 import chicken from '../images/food/chicken.jpg';
-import blackTea from '../images/food/blacktea.png'; // Updated file extension
-import decafCoffee from '../images/food/decafcoffee.png'; // Updated file extension
-import greenTea from '../images/food/greentea.png'; // Updated file extension
+import blackTea from '../images/food/blacktea.png'; 
+import decafCoffee from '../images/food/decafcoffee.png'; 
+import greenTea from '../images/food/greentea.png'; 
 import lamb from '../images/food/lamb.jpg';
 
-// A function or object to map item names to their images
 const itemImages = {
   Apple: apples,
   Avocado: avacado,
@@ -88,7 +87,7 @@ function Cart() {
         updatedCartItems[itemIndex].quantity -= 1;
         setCartItems(updatedCartItems);
       } else {
-        // If quantity is 1, remove the item from the cart
+
         const filteredCartItems = updatedCartItems.filter(item => item.name !== itemName);
         setCartItems(filteredCartItems);
       }

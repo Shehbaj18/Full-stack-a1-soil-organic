@@ -1,8 +1,8 @@
 import React, { useState } from "react";
 import { Form, Alert } from "react-bootstrap";
 import { useHistory } from "react-router-dom";
-import "./Registration.css"; // Import custom CSS file for registration form styles
-import registerImage from "../images/register.jpg"; // Import the image
+import "./Registration.css"; 
+import registerImage from "../images/register.jpg"; 
 
 function Registration() {
   const [name, setName] = useState("");
@@ -33,9 +33,9 @@ function Registration() {
       email: email,
       password: password,
       phone: phone,
-      joinDate: new Date().toISOString() // Date of joining
+      joinDate: new Date().toISOString() 
     };
-    localStorage.setItem("userData", JSON.stringify(userData)); // Store user data in local storage
+    localStorage.setItem("userData", JSON.stringify(userData)); 
 
     setRegistrationSuccess(true);
     setTimeout(() => {
@@ -45,7 +45,7 @@ function Registration() {
 
   return (
     <div>
-      {/* Set background image for the profile page */}
+
       <style>
         {`
           body {

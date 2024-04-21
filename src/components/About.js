@@ -10,7 +10,7 @@ function About() {
     return ( 
       <div>
         <div className="box0">
-          <div className="text-center"> {/* Center align the content */}
+          <div className="text-center"> 
             <h1>Here's Our Story</h1>
           </div>
         </div>
@@ -30,7 +30,6 @@ function About() {
           </div>
         </div>
 
-        {/* Section 2: Image on the left, text on the right */}
         <div className="box2">
           <div className ="container2">
             <div className="row">
@@ -47,7 +46,6 @@ function About() {
           </div>
         </div>
 
-        {/* Section 3: Text on the left, image on the right */}
         <div className="box3">
           <div className ="container3">
             <div className="row">
@@ -64,7 +62,6 @@ function About() {
           </div>
         </div>
 
-        {/* Section 4: Image on the left, text on the right */}
         <div className="box4">
           <div className ="container4">
             <div className="row">
@@ -81,7 +78,7 @@ function About() {
           </div>
         </div>
         <div className="box0">
-          <div className="text-center"> {/* Center align the content */}
+          <div className="text-center"> 
             <h2>Together, we can cultivate a healthier, more sustainable future for all.</h2>
           </div>
         </div>

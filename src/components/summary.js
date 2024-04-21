@@ -1,7 +1,6 @@
 import React from 'react';
 import { useLocation } from 'react-router-dom';
-// Import the itemImages mapping from your Cart component
-import { itemImages } from './cart'; // Correctly importing itemImages with the correct caseimport apples from '../images/food/apples.jpg';
+import { itemImages } from './cart'; 
 import avacado from '../images/food/avocado.jpg';
 import blueberries from '../images/food/blueberries.jpg';
 import capsicum from '../images/food/capsicum.jpg';
@@ -25,16 +24,14 @@ import decafCoffee from '../images/food/decafcoffee.png';
 import greenTea from '../images/food/greentea.png';
 import lamb from '../images/food/lamb.jpg';
 
-// Remove the second declaration of itemImages here
 
 function Summary() {
   const location = useLocation();
   const { cartItems } = location.state;
 
-  // Function to get the image for each item
   const getImageForItem = (itemName) => {
-    // Return the image path from the mapping, or a default image if not found
-    return itemImages[itemName] || 'path/to/default/image.jpg'; // Use the imported itemImages directly
+
+    return itemImages[itemName] || 'path/to/default/image.jpg'; 
   };
 
   return (
@@ -50,7 +47,6 @@ function Summary() {
           </li>
         ))}
       </ul>
-      {/* Add any other summary information you want to display */}
     </div>
   );
 }
