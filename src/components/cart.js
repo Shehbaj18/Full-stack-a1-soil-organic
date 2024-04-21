@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { useHistory } from 'react-router-dom';
+import './cart.css';
 
 import apples from '../images/food/apples.jpg';
 import avacado from '../images/food/avocado.jpg';
@@ -109,28 +110,28 @@ function Cart() {
   };
 
   return (
-    <div>
+    <div className="cart-container">
       <h2>Cart</h2>
       {cartItems && cartItems.length > 0 ? (
         <div>
-          <ul style={{ padding: 0 }}>
+          <ul className="cart-items-list">
             {cartItems.map((item, index) => (
-              <li key={index} style={{ listStyleType: "none", marginBottom: "20px", display: "flex", alignItems: "center" }}>
-                <img src={getImageForItem(item.name)} alt={item.name} style={{ width: "100px", marginRight: "20px" }} />
-                <div>
+              <li key={index} className="cart-item">
+                <img src={getImageForItem(item.name)} alt={item.name} />
+                <div className="item-details">
                   <div><strong>{item.name}</strong> - ${item.price} each</div>
                   <div>Quantity: {item.quantity}</div>
-                  <div>
-                    <button style={{ marginRight: "10px" }} onClick={() => handleAddItem(item.name)}>+</button>
-                    <button style={{ marginRight: "10px" }} onClick={() => handleRemoveItem(item.name)}>-</button>
+                  <div className="item-actions">
+                    <button onClick={() => handleAddItem(item.name)}>+</button>
+                    <button onClick={() => handleRemoveItem(item.name)}>-</button>
                   </div>
                 </div>
               </li>
             ))}
           </ul>
-          <p>Total: ${calculateTotalPrice()}</p>
-          <button style={{ marginRight: "10px" }} onClick={handleCheckout}>Proceed to Checkout</button>
-          <button onClick={handleEmptyCart}>Empty Cart</button>
+          <p className="total-price">Total: ${calculateTotalPrice()}</p>
+          <button className="checkout-button" onClick={handleCheckout}>Proceed to Checkout</button>
+          <button className="empty-cart-button" onClick={handleEmptyCart}>Empty Cart</button>
         </div>
       ) : (
         <p>Your cart is empty.</p>
