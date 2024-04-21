@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
-import apples from '../images/food/apples.jpg';
-import avacado from '../images/food/avocado.jpg';
-import blueberries from '../images/food/blueberries.jpg';
+import s1 from '../images/s1.jpg';
+import nutrition from '../images/nutrition.jpg';
+import s3 from '../images/s3.jpg';
 import './seminars.css';
 
 function Seminars() {
@@ -15,9 +15,9 @@ function Seminars() {
     } else {
       // Define the fruit products with their image and price
       const seminarSpecials = [
-        { name: "Gateway to Small-Scale Farming" , image: apples, price: 25, venue: '123 Swanston Street, Melbourne' },
-        { name: 'Nutrition for Wellness', image: avacado, price: 30, venue: 'Online' },
-        { name: "Beginner's Guide to Growing Your Own Vegetables", image: blueberries, price: 50, venue: 'Melbourne Convention Centre' },
+        { name: "Gateway to Small-Scale Farming" , image: s1, price: 25, venue: '123 Swanston Street, Melbourne' },
+        { name: 'Nutrition for Wellness', image: nutrition, price: 30, venue: 'Online' },
+        { name: "Beginner's Guide to Growing Your Own Vegetables", image: s3, price: 50, venue: 'Melbourne Convention Centre' },
       ];
       setSeminars(seminarSpecials);
       localStorage.setItem('seminars', JSON.stringify(seminarSpecials));
