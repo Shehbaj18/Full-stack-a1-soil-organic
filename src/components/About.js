@@ -1,23 +1,30 @@
 import React from 'react';
 import './About.css';
-import farmers from '../images/farmers.jpg';
+import about1 from '../images/about1.jpg';
+import about2 from '../images/about2.jpg';
+import about3 from '../images/about3.jpg';
+import about4 from '../images/about4.jpg';
+
 
 function About() {
     return ( 
       <div>
-        {/* Section 1: Text on the left, image on the right */}
+        <div className="box0">
+          <div className="text-center"> {/* Center align the content */}
+            <h1>Here's Our Story</h1>
+          </div>
+        </div>
         <div className="box1">
-          <div className ="container1">
+          <div className="container1">
             <div className="row">
               <div className="col-md-6">
                 <div className="text1">
-                  <h1 className="text1.1">Here's Our Story</h1>
                   <h2>About Us</h2>
                   <p>At SOIL Organics, we're rooted in a commitment to nourishing communities with premium, organic produce. As a long-standing organic food grocer in Melbourne, we've cultivated a legacy of providing fresh, high-quality food while fostering education on sustainable living practices.</p>
                 </div>
               </div>
               <div className="col-md-6">
-                <img src={farmers} alt="Farmers" className="img-fluid" />
+                <img src={about1} alt="About1" className="img-fluid" />
               </div>
             </div>
           </div>
@@ -28,11 +35,11 @@ function About() {
           <div className ="container2">
             <div className="row">
               <div className="col-md-6">
-                <img src={farmers} alt="Farmers" className="img-fluid" />
+                <img src={about2} alt="About2" className="img-fluid" />
               </div>
               <div className="col-md-6">
                 <div className="text2">
-                  <h2>*Our Mission</h2>
+                  <h2>Our Mission</h2>
                   <p>We believe in more than just selling groceries. We're dedicated to empowering individuals to make informed choices about their health and the planet. That's why we offer face-to-face seminars on topics ranging from diet and nutrition to small-scale organic farming. At SOIL, we're committed to cultivating a deeper understanding of the impact our food choices have on our bodies and the environment.</p>
                 </div>
               </div>
@@ -51,7 +58,7 @@ function About() {
                 </div>
               </div>
               <div className="col-md-6">
-                <img src={farmers} alt="Farmers" className="img-fluid" />
+                <img src={about3} alt="About3" className="img-fluid" />
               </div>
             </div>
           </div>
@@ -62,7 +69,7 @@ function About() {
           <div className ="container4">
             <div className="row">
               <div className="col-md-6">
-                <img src={farmers} alt="Farmers" className="img-fluid" />
+                <img src={about4} alt="About4" className="img-fluid" />
               </div>
               <div className="col-md-6">
                 <div className="text4">
@@ -73,15 +80,9 @@ function About() {
             </div>
           </div>
         </div>
-        <div className="box4">
-          <div className ="container4">
-            <div className="row">
-              <div className="col-md-6">
-                <div className="text4">
-                  <h2>Together, we can cultivate a healthier, more sustainable future for all.</h2>
-                </div>
-              </div>
-            </div>
+        <div className="box0">
+          <div className="text-center"> {/* Center align the content */}
+            <h2>Together, we can cultivate a healthier, more sustainable future for all.</h2>
           </div>
         </div>
       </div>

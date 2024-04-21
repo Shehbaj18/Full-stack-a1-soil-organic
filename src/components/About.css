@@ -5,7 +5,7 @@
 .container2,
 .container3,
 .container4 {
-  padding: 20px;
+  padding: 10px;
 }
 
 .text1,
@@ -15,27 +15,27 @@
   padding: 20px;
 }
 
-.text1 h1,
-.text2 h1,
-.text3 h1,
-.text4 h1 {
-  font-size: 24px;
-  margin-bottom: 10px;
+.box0 {
+  font-size: 30px;
+  font-weight: 400;
+  padding: 5px;
+  text-align: center;
+  align-content: center;
 }
 
 .text1 h2,
 .text2 h2,
 .text3 h2,
 .text4 h2 {
-  font-size: 20px;
-  margin-bottom: 10px;
+  font-size: 30px;
+  margin-bottom: 5px;
 }
 
 .text1 p,
 .text2 p,
 .text3 p,
 .text4 p {
-  font-size: 16px;
+  font-size: 20px;
 }
 
 /* Image styles */
@@ -45,41 +45,31 @@
 }
 
 /* Box styles */
-.box1,
-.box2,
-.box3,
+.box1 {
+  background-color: #faffb1;
+}
+
+.box2 {
+  background-color: #d4ffb2;
+}
+
+.box3 {
+  background-color: #faffb1;
+}
+
 .box4 {
-  margin-bottom: 40px;
+  background-color: #d4ffb2;
 }
 
-/* Box 1: Text on the left, image on the right */
-.container1 {
-  display: flex;
-  flex-direction: row;
-  justify-content: space-between;
-  align-items: center;
+.box0 {
+  background-color: #ffb49a;
 }
 
-/* Box 2: Image on the left, text on the right */
-.container2 {
-  display: flex;
-  flex-direction: row-reverse;
-  justify-content: space-between;
-  align-items: center;
+.box0 .text-center {
+  text-align: center;
 }
 
-/* Box 3: Text on the left, image on the right */
-.container3 {
-  display: flex;
-  flex-direction: row;
-  justify-content: space-between;
-  align-items: center;
-}
-
-/* Box 4: Image on the left, text on the right */
-.container4 {
-  display: flex;
-  flex-direction: row-reverse;
-  justify-content: space-between;
-  align-items: center;
+.box0 h2{
+  margin: 10px;
+  font-size: 30px;
 }
