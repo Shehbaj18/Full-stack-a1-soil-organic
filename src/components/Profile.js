@@ -31,13 +31,13 @@ function Profile() {
     });
     setSuccessMessage("");
   };
-
+  // function to delete user data in local storage
   const handleDelete = () => {
     localStorage.removeItem("userData");
     setUserData(null);
     setSuccessMessage("User deleted successfully.");
   };
-
+  // function to save user data in local storage
   const handleSaveEdit = () => {
     localStorage.setItem("userData", JSON.stringify(editData));
     setUserData(editData);

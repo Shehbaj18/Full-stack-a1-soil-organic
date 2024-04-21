@@ -1,9 +1,11 @@
 import React, { useState, useEffect } from "react";
 
+// Component to display individual meal
 export default function Meal({ meal }) {
   const [imageUrl, setImageUrl] = useState("");
 
   useEffect(() => {
+    // Fetch recipe information to get image URL
     fetch(
       `https://api.spoonacular.com/recipes/${meal.id}/information?apiKey=4bdc3d93e1a144939cd6f927f0060cee&includeNutrition=false`
     )

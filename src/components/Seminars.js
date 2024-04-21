@@ -8,6 +8,7 @@ function Seminars() {
   const [seminars, setSeminars] = useState([]);
 
   useEffect(() => {
+    // Check for stored seminars in local storage
 
     const storedSeminars = JSON.parse(localStorage.getItem('seminars'));
     if (storedSeminars) {

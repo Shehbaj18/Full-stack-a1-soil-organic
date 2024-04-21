@@ -58,6 +58,7 @@ function ShoppingCart({ cartItems, setCartItems }) {
   };
 
   useEffect(() => {
+    // Check for stored cart items in local storage
 
     const storedCartItems = JSON.parse(localStorage.getItem('cartItems'));
     if (storedCartItems) {
@@ -97,6 +98,7 @@ function ShoppingCart({ cartItems, setCartItems }) {
     }, 3000);
   };
   
+  // Function to navigate to cart page
 
   const handleCheckCart = () => {
     history.push('/cart');

@@ -1,3 +1,4 @@
+// importing component
 import React from 'react';
 import { BrowserRouter as Router, Switch, Route } from 'react-router-dom';
 import Banner from './components/Banner';
@@ -19,6 +20,7 @@ function App() {
   return (
     <>
       <Router>
+        {/* Render the  component */}
         <Banner />
         <NavBar />
         <div className="container">

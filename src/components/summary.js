@@ -1,6 +1,6 @@
 import React from 'react';
 import { useLocation } from 'react-router-dom';
-import { itemImages } from './cart'; 
+import { itemImages } from './cart';  // Importing itemImages from cart.js
 import avacado from '../images/food/avocado.jpg';
 import blueberries from '../images/food/blueberries.jpg';
 import capsicum from '../images/food/capsicum.jpg';
@@ -30,7 +30,7 @@ function Summary() {
   const { cartItems } = location.state;
 
   const getImageForItem = (itemName) => {
-
+// Returning image for the item
     return itemImages[itemName] || 'path/to/default/image.jpg'; 
   };
 

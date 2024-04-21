@@ -21,6 +21,7 @@ function Registration() {
       setFlag("weakPassword");
       return;
     }
+        // Check if any fields are empty
 
     if (!name || !email || !password || !phone) {
       setFlag("emptyFields");
@@ -35,6 +36,8 @@ function Registration() {
       phone: phone,
       joinDate: new Date().toISOString() 
     };
+        // Store user data in local storage
+
     localStorage.setItem("userData", JSON.stringify(userData)); 
 
     setRegistrationSuccess(true);
