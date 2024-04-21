@@ -1,11 +1,12 @@
 .meal-plan-container {
-    max-width: 600px;
+    max-width: 800px;
     margin: 0 auto;
     padding: 20px;
-    background-color: #f7f7f7;
+    background-color: #ffb49a;
     border-radius: 10px;
     box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
   }
+
   
   .meal-plan-form {
     margin-bottom: 20px;
@@ -32,7 +33,7 @@
   
   button {
     padding: 10px 20px;
-    background-color: #007bff;
+    background-color: #000000;
     color: #fff;
     border: none;
     border-radius: 5px;
@@ -41,7 +42,8 @@
   }
   
   button:hover {
-    background-color: #0056b3;
+    background-color: #16450e;
+    text-decoration: underline;
   }
   
   p {
