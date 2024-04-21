@@ -76,7 +76,6 @@
 .vegetable-tips-container {
     max-width: 1000px;
     margin: 20px auto;
-    padding: 20px;
     background-color: #d4ffb2;
     border-radius: 8px;
   }
@@ -107,3 +106,13 @@
     margin: 5px 10px 5px 10px 
   }
   
+  .heading-container {
+    background-image: url(../images/about2.jpg);
+    background-size: cover; /* Ensure the background image covers the container */
+    background-position: center; /* Center the background image */
+  }
+
+.heading-container h1,h2{
+    color: #fff;
+}
+
