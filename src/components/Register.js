@@ -55,7 +55,7 @@ function Registration() {
             font-family: sans-serif;
           }
         `}
-          </style>
+      </style>
       <div className="container dark-container">
         <div className="row justify-content-center">
           <div className="col-md-6">
@@ -128,6 +128,10 @@ function Registration() {
                       Registration successful! Redirecting to home page...
                     </Alert>
                   )}
+
+                  <p className="text-white text-center mt-3">
+                    Already a member? <a href="/login">Sign in</a>
+                  </p>
                 </form>
               </div>
             </div>
