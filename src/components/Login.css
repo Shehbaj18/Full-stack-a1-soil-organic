@@ -1,0 +1,21 @@
+.card-body{
+    background-color: rgba(4, 49, 13, 0.274);
+    color: black;
+}
+
+h3{
+    font-weight: 600;
+}
+
+.card-footer{
+    background-color: black;
+    text-align: left;
+}
+
+.card-footer text{
+    padding: 10px;
+}
+.card-footer a {
+    color: white; /* Change link color to white */
+  }
+  

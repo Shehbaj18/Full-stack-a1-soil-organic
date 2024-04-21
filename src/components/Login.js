@@ -2,6 +2,7 @@ import React, { useState } from "react";
 import { Form, Button, Alert } from "react-bootstrap";
 import { useHistory, Link } from "react-router-dom"; 
 import profileImage from "../images/profile.jpg"; 
+import './Login.css';
 
 function Login() {
   const [emaillog, setEmaillog] = useState("");
@@ -40,15 +41,15 @@ function Login() {
           }
         `}
       </style>
-      <div className="container dark-container">
+      <div className="container1">
         <div className="row justify-content-center">
           <div className="col-md-6">
-            <div className="card mt-5">
+            <div className="card">
               <div className="card-body">
-                <h3 className="card-title text-center mb-4 text-white">Log In</h3>
+                <h3 className="card-title text-center mb-4">Log In</h3>
                 <Form onSubmit={handleLogin}>
                   <div className="form-group">
-                    <label className="text-white">Email</label>
+                    <label className="text-black">Email</label>
                     <input
                       type="email"
                       className="form-control"
@@ -59,7 +60,7 @@ function Login() {
                   </div>
 
                   <div className="form-group">
-                    <label className="text-white">Password</label>
+                    <label className="text-black">Password</label>
                     <input
                       type="password"
                       className="form-control"
@@ -83,7 +84,7 @@ function Login() {
                 </Form>
               </div>
 
-              <div className="card-footer text-center">
+              <div className="card-footer">
                 <p className="text-white mb-0">Not a member? <Link to="/register">Join now</Link></p>
               </div>
             </div>
