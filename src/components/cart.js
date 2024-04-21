@@ -1,7 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { useHistory } from 'react-router-dom';
 
-// Import images
 import apples from '../images/food/apples.jpg';
 import avacado from '../images/food/avocado.jpg';
 import blueberries from '../images/food/blueberries.jpg';
