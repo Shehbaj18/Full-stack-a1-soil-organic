@@ -110,18 +110,18 @@ function Cart() {
   };
 
   return (
-    <div className="cart-container">
+    <div className="final-cart-container">
       <h2>Cart</h2>
       {cartItems && cartItems.length > 0 ? (
         <div>
-          <ul className="cart-items-list">
+          <ul className="final-cart-items-list">
             {cartItems.map((item, index) => (
-              <li key={index} className="cart-item">
+              <li key={index} className="final-cart-item">
                 <img src={getImageForItem(item.name)} alt={item.name} />
-                <div className="item-details">
+                <div className="final-item-details">
                   <div><strong>{item.name}</strong> - ${item.price} each</div>
                   <div>Quantity: {item.quantity}</div>
-                  <div className="item-actions">
+                  <div className="final-item-actions">
                     <button onClick={() => handleAddItem(item.name)}>+</button>
                     <button onClick={() => handleRemoveItem(item.name)}>-</button>
                   </div>
