@@ -16,17 +16,6 @@ function Home() {
           </div>
         </div>
       </div>
-      <div className="banner2">
-        <div className ="container-xx2">
-          <div className="row">
-            <div className = "banner-details">
-              <h1 className="text1">Shop Fresh Produce</h1>
-              <h2>Looking for fresh and healthy vegggetables? Visit our store or shop online today! </h2>
-              <Link className="button" to ="./Shop/vegetables">Buy Veggies</Link>
-            </div>
-          </div>
-        </div>
-      </div>
       <div className="banner3">
         <div className ="container-xx3">
           <div className="row">
