@@ -128,6 +128,7 @@ function Cart() {
               </li>
             ))}
           </ul>
+          
           <p>Total: ${calculateTotalPrice()}</p>
           <button style={{ marginRight: "10px" }} onClick={handleCheckout}>Proceed to Checkout</button>
           <button onClick={handleEmptyCart}>Empty Cart</button>
