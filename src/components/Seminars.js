@@ -8,6 +8,9 @@ import farmersImage from '../images/farmers.jpg';
 function Seminars() {
   const [seminars, setSeminars] = useState([]);
 
+
+  
+
   useEffect(() => {
     // Check for stored seminars in local storage
 
