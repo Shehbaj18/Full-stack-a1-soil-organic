@@ -56,22 +56,25 @@ function Cart() {
 
   const [cartItems, setCartItems] = useState([]);
 
+  // Effect hook to load cart items from localStorage
   useEffect(() => {
-    // Load cart items from localStorage
-    const storedCartItems = JSON.parse(localStorage.getItem('cartItems'));
+  const storedCartItems = JSON.parse(localStorage.getItem('cartItems'));
     if (storedCartItems) {
       setCartItems(storedCartItems);
     }
   }, []);
 
+  // Function to get image for a given item name
   const getImageForItem = (itemName) => {
     return itemImages[itemName] || 'path/to/default/image.jpg';
   };
 
+    // Function to handle checkout
   const handleCheckout = () => {
     history.push('/checkout');
   };
 
+    // Function to handle adding an item to the cart
   const handleAddItem = (itemName) => {
     const itemIndex = cartItems.findIndex(item => item.name === itemName);
     if (itemIndex !== -1) {
@@ -81,6 +84,7 @@ function Cart() {
     }
   };
 
+    // Function to handle removing an item from the cart
   const handleRemoveItem = (itemName) => {
     const itemIndex = cartItems.findIndex(item => item.name === itemName);
     if (itemIndex !== -1) {
@@ -96,11 +100,13 @@ function Cart() {
     }
   };
 
+    // Function to handle emptying the cart
   const handleEmptyCart = () => {
     setCartItems([]);
     localStorage.removeItem('cartItems');
   };
 
+    // Function to calculate total price of items in the cart
   const calculateTotalPrice = () => {
     let totalPrice = 0;
     cartItems.forEach(item => {
