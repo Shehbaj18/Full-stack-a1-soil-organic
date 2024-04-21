@@ -115,4 +115,9 @@
 .heading-container h1,h2{
     color: #fff;
 }
-
+.info-container img {
+  display: block; /* Ensure the image is on a new line */
+  margin: 20px auto; /* Add margin above and below the image */
+  max-width: 100%; /* Ensure the image is not wider than its container */
+  height: 50vh; /* Maintain aspect ratio */
+}
