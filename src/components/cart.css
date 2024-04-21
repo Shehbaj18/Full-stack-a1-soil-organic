@@ -2,7 +2,7 @@
   max-width: 800px;
   margin: 0 auto;
   padding: 20px;
-  text-align: center; /* Center align the content */
+  text-align: center; 
 }
 
 .final-cart-container h2 {
@@ -17,8 +17,8 @@
 }
 
 .final-cart-item {
-  width: 400px; /* Set width for each item container */
-  margin: 0 auto 20px; /* Center item container and add margin bottom */
+  width: 400px; 
+  margin: 0 auto 20px; 
   display: flex;
   align-items: center;
   border-bottom: 1px solid #eee;
