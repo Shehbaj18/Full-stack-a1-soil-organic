@@ -10,7 +10,7 @@ import Profile from './components/Profile';
 import Shop from './components/Shop';
 import Seminars from './components/Seminars';
 import Specials from './components/specials';
-import MealPlan from './components/MealPlan';
+import MealPlan from './components/MealPlan'; 
 import Cart from './components/cart'; 
 import Checkout from './components/checkout'; 
 import Footer from './components/footer';
@@ -47,6 +47,9 @@ function App() {
             </Route>
             <Route exact path="/specials">
               <Specials />
+            </Route>
+            <Route exact path="/seminars">
+              <Seminars />
             </Route>
             <Route exact path="/mealplan">
               <MealPlan />
